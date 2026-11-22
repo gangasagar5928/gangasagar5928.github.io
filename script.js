@@ -184,7 +184,7 @@
       description: 'High-gain communications satellite maintaining continuous hailing frequencies. Connect directly for hardware security research, tactical defense engineering partnerships, and mission-critical consulting.',
       specs: [
         'Email: singhamankumar.5928@gmail.com',
-        'WhatsApp: +91 9460075023',
+        'WhatsApp: Contact on WhatsApp',
         'GitHub: github.com/gangasagar5928',
         'LinkedIn: linkedin.com/in/gangasagar5928',
         'Location: Greater Noida, UP 201310',
