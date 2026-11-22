@@ -1,3 +1,5 @@
 *.zip
 .DS_Store
 Thumbs.db
+.firebase/
+firebase-debug.log*
