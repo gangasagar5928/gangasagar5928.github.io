@@ -1,5 +1,7 @@
 User-agent: *
 Allow: /
 
+# Canonical Sitemaps for Googlebot, Bingbot & Search Crawlers
+Sitemap: https://gangasagar-portfolio.web.app/sitemap.xml
+Sitemap: https://gangasagar-portfolio.web.app/sitemap.txt
 Sitemap: https://gangasagar5928.github.io/sitemap.xml
-Sitemap: https://gangasagar5928.github.io/sitemap.txt
