@@ -1138,8 +1138,64 @@
   if (backTopBtn) {
     backTopBtn.addEventListener('click', () => {
       window.scrollTo({ top: 0, behavior: 'smooth' });
+      if (window.location.hash) {
+        history.replaceState(null, '', window.location.pathname + window.location.search);
+      }
     });
   }
+
+  // Smooth Section Navigation & URL Hash Cleaner (Eliminates #hash in Address Bar)
+  document.addEventListener('click', (e) => {
+    const anchor = e.target.closest('a[href^="#"]');
+    if (!anchor) return;
+    const href = anchor.getAttribute('href');
+    if (!href || href === '#') return;
+
+    const targetEl = document.querySelector(href);
+    if (targetEl) {
+      e.preventDefault();
+
+      // If in Cosmos mode, switch to Grid mode first so section is visible
+      if (document.body.classList.contains('mode-cosmos')) {
+        setViewMode('grid');
+      }
+
+      const hudHeight = 72;
+      const targetPos = targetEl.getBoundingClientRect().top + window.pageYOffset - hudHeight;
+      window.scrollTo({
+        top: Math.max(0, targetPos),
+        behavior: 'smooth'
+      });
+
+      // Keep address bar clean without hash
+      if (window.location.hash) {
+        history.replaceState(null, '', window.location.pathname + window.location.search);
+      }
+    }
+  });
+
+  // Strip initial hash on load if present, while honoring destination scroll
+  function cleanInitialHash() {
+    if (window.location.hash) {
+      const hash = window.location.hash;
+      const targetEl = document.querySelector(hash);
+      history.replaceState(null, '', window.location.pathname + window.location.search);
+      if (targetEl) {
+        if (document.body.classList.contains('mode-cosmos')) {
+          setViewMode('grid');
+        }
+        setTimeout(() => {
+          const hudHeight = 72;
+          const targetPos = targetEl.getBoundingClientRect().top + window.pageYOffset - hudHeight;
+          window.scrollTo({ top: Math.max(0, targetPos), behavior: 'smooth' });
+        }, 120);
+      }
+    }
+  }
+
+  window.addEventListener('hashchange', () => {
+    history.replaceState(null, '', window.location.pathname + window.location.search);
+  });
 
   // Mobile Menu Drawer
   const mobileMenuBtn = document.getElementById('mobile-menu-btn');
@@ -1296,6 +1352,8 @@
     // Check saved view mode preference (default: cosmos)
     const savedMode = localStorage.getItem('cosmos_view_mode') || 'cosmos';
     setViewMode(savedMode);
+
+    cleanInitialHash();
 
     syncLiveGitHubData();
   }
