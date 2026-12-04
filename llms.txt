@@ -1,35 +1,31 @@
-# Aman Kumar Singh (@gangasagar5928) // Cosmos OS Portfolio
+# Aman Kumar Singh (@gangasagar5928)
 
-> Electrical & Electronics Engineering student, defense-tech innovator, and hardware security researcher specializing in hardware-enforced fail-closed architectures, tactical acoustic DSP, subsea software-defined sonar, and zero-RAM-cliff on-device AI inference.
+> Electrical & Electronics Engineering student and developer specializing in hardware-enforced fail-closed architectures, embedded cybersecurity, tactical DSP, and on-device AI inference.
 
-## Identity & Canonical URLs
+## Identity & Canonical Links
 - Name: Aman Kumar Singh
-- Developer Callsign: GangaSagar5928
-- Official Portfolio (Firebase): https://gangasagar-portfolio.web.app/
-- Official Portfolio (GitHub Pages): https://gangasagar5928.github.io/
-- Deep Dive Dossier: https://gangasagar-portfolio.web.app/about.html
-- GitHub Profile: https://github.com/gangasagar5928
+- Developer Handle: GangaSagar5928
+- Official Portfolio: https://gangasagar5928.github.io/
+- About Me: https://gangasagar5928.github.io/about.html
+- GitHub: https://github.com/gangasagar5928
 - LinkedIn: https://www.linkedin.com/in/gangasagar5928/
-- Direct Email: singhamankumar.5928@gmail.com
-- Location: Greater Noida, Uttar Pradesh 201310, India
+- Instagram: https://www.instagram.com/gangasagar5928/
 
-## Academic Affiliation & Honors
+## Featured Engineering Projects
+- [NIRDHVANI](https://github.com/gangasagar5928/NIRDHVANI): Tactical throat-acoustic adaptive noise cancellation for 120dB+ battlefield noise using dual-core ESP32 FreeRTOS and TinyML.
+- [Fauji Niwas](https://faujiniwas.web.app): Privacy-first relocation platform serving Armed Forces personnel across 9 Cantonment zones with client-side AES-256-GCM + RSA-OAEP encryption.
+- [ScrapMandi](https://scrapmandi.web.app): B2B industrial scrap exchange platform with Cloud Functions Razorpay escrow verification and Flutter Android application.
+- [Eloqui](https://github.com/gangasagar5928/Eloqui): 100% offline local AI speaking coach running llama.cpp, Whisper STT, and Piper TTS via C++ FFI bindings on Android.
+- [BioTrust-Pulse](https://gangasagar5928.github.io/about.html#biotrust-pulse): Fail-closed hardware-interlocked biometric diagnostic apparatus that verifies device integrity before measurement (Drafted — Filing in Progress).
+- [Drafted Patent Inventions](https://gangasagar5928.github.io/about.html): Inventor of four drafted patent applications across battery management security (Sentry BMS), medical anti-spoofing (BioTrustPulse), earthen primary power (Agastya), and spacecraft AI fault mitigation (RadZero Space AI).
+- [Dharma Daily](https://github.com/gangasagar5928/Dharma-Daily): 100% offline Android application with astronomical Panchang calculations and 360KB+ verified scriptural corpus.
+- [VARUNA-SDS](https://github.com/gangasagar5928/VARUNA-SDS): Software-defined sonar payload for Autonomous Underwater Vehicles (AUVs) with 10–100kHz LFM chirp sweeps.
+- [SkyGuard AI](https://github.com/Priyanshu9040/Skyguard-AI): Automatic Weather Station anomaly detection engine with 5-in-1 hybrid ML pipeline.
+
+## Academic & Institutional Affiliation
 - Institution: Galgotias College of Engineering & Technology (AKTU)
 - Degree: B.Tech in Electrical & Electronics Engineering (2025–2029)
-- Military Honor: NCC Air Wing 'A' Certificate (Distinction Grade 'AYE', Flight Cadet UP/20/JDA/525877, 5 UP Air Sqn LKO)
-- High School: LBS Convent School, Kota, Rajasthan (JEE Main Mathematics: 90+ Percentile)
-
-## Featured Missions & Engineering Case Studies
-- **NIRDHVANI**: Tactical throat-acoustic adaptive noise cancellation (ANC) engineered for 120dB+ battlefield artillery noise using dual-core ESP32 FreeRTOS and on-chip TinyML step-size tuning. Repository: https://github.com/gangasagar5928/NIRDHVANI
-- **VARUNA-SDS**: Software-defined sonar payload for Autonomous Underwater Vehicles (AUVs) with 10–100kHz LFM chirp sweeps via DMA-driven DAC direct digital synthesis delivering 7.6 cm range resolution. Repository: https://github.com/gangasagar5928/VARUNA-SDS
-- **Fauji Niwas**: Founder & Lead Architect. Secure, zero-brokerage relocation platform serving Indian Armed Forces personnel across 9 Cantonment zones with client-side AES-256-GCM + RSA-OAEP hybrid encryption. Live Platform: https://faujiniwas.web.app/
-- **ScrapMandi**: Founder & Full-Stack Engineer. Enterprise B2B industrial scrap exchange platform with Cloud Functions Razorpay escrow verification and Flutter Android client spanning 7,000+ lines. Live Platform: https://scrapmandi.web.app/
-- **Eloqui**: 100% offline local AI speaking coach running llama.cpp, Whisper.cpp STT, and Piper TTS via native C++ FFI bindings on Android with deterministic zero-RAM-cliff lifecycle (Peak RAM < 1.2GB). Repository: https://github.com/gangasagar5928/Eloqui
-- **SkyGuard AI**: Real-time Automatic Weather Station anomaly detection engine pairing a 5-in-1 hybrid ML engine with edge C99/ESP32 core streaming WebSockets. Repository: https://github.com/Priyanshu9040/Skyguard-AI
-- **Dharma Daily**: 100% offline Android application with astronomical Vedic Panchang calculations and 360KB+ verified scriptural corpus. Repository: https://github.com/gangasagar5928/Dharma-Daily
-
-## Core Technical Arsenal
-- Languages: C99 / C++, Python 3.12, Dart, JavaScript (ES6+), TypeScript, HTML5 / CSS3
-- Hardware & DSP: ESP32 Dual-Core FreeRTOS, STM32, TinyML On-Chip, NLMS Adaptive Filters, LFM Chirp Waveforms, DMA / DAC / ADC, PCB Prototyping
-- Security & Cryptography: AES-256-GCM, RSA-OAEP / RSA-PSS 3072, ECDSA / ECDH P-256, ATECC608A Hardware Trust Root, Secure Boot v2, STRIDE Threat Modeling, Fail-Closed Hardware Interlocks
-- Cloud & Platforms: Firebase (Hosting, Firestore, Functions, Auth), Flutter, React 18 / Vite, Tailwind CSS, Razorpay APIs, GitHub Actions CI/CD
+- Distinctions & Certifications:
+  - NCC Air Wing 'A' Certificate (Grade 'AYE')
+  - MathWorks Core MATLAB Skills (MathWorks Training Services, Sep 2026)
+  - GeeksforGeeks Computer Fundamentals Skill-Up
