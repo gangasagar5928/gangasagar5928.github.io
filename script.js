@@ -12,188 +12,188 @@
   // =========================================================================
   const CELESTIAL_DATA = {
     sun: {
-      designation: 'CORE CELESTIAL BODY // CENTRAL STAR',
+      designation: 'CANDIDATE PROFILE // OVERVIEW',
       title: 'Aman Kumar Singh (@gangasagar5928)',
-      category: 'HARDWARE SECURITY & TACTICAL DSP LEAD',
-      status: 'SYSTEM OPERATIONAL',
-      visual: 'assets/projects/faujiniwas_logo.png', // Fallback or profile avatar
+      category: 'EMBEDDED SYSTEMS, SECURITY & FULL-STACK ENGINEER',
+      status: 'OPEN TO INTERNSHIPS & ROLES',
+      visual: 'assets/projects/faujiniwas_logo.png',
       visualType: 'contain',
-      description: 'Electrical & Electronics Engineering student at Galgotias College of Engineering & Technology. Specializing in hardware-enforced fail-closed systems, anti-tamper cryptographic architectures (AES-256-GCM + RSA-OAEP), battlefield throat-acoustic noise cancellation (NIRDHVANI), and zero-RAM-cliff on-device AI inference pipelines. Founder of Fauji Niwas housing relocation infrastructure.',
+      description: 'Electrical & Electronics Engineering student at Galgotias College of Engineering & Technology. I build reliable embedded hardware, real-time audio and sonar signal processing, offline mobile AI apps, and full-stack web platforms. Founder of Fauji Niwas and ScrapMandi.',
       specs: [
         '2,150+ GitHub Commits',
         '217-Day Active Streak',
-        'NCC Air Wing Flight Cadet ("AYE")',
+        'NCC Air Wing ("AYE" Grade)',
         'B.Tech EEE @ Galgotias (AKTU)',
-        'Founder: Fauji Niwas (9 Cantonments)',
+        'Founder: Fauji Niwas (9 Cities)',
         'Founder: ScrapMandi B2B'
       ],
-      tags: ['C99 / C++', 'ESP32 FreeRTOS', 'Hardware Security', 'Fail-Closed Interlocks', 'TinyML', 'Flutter', 'Firebase'],
+      tags: ['C99 / C++', 'ESP32 FreeRTOS', 'Hardware Security', 'Audio & Sonar DSP', 'TinyML', 'Flutter', 'Firebase'],
       repoUrl: 'https://github.com/gangasagar5928',
       liveUrl: 'about.html',
-      liveText: 'Deep Dive About Me ↗'
+      liveText: 'Full About Page ↗'
     },
     p1: {
-      designation: 'ORBIT 01 // INNER TACTICAL CORRIDOR',
-      title: 'NIRDHVANI — Decoupled Throat-Acoustic ANC System',
-      category: 'TACTICAL ACOUSTIC DSP & TINYML',
-      status: 'HARDWARE PROTOTYPE TESTED',
+      designation: 'PROJECT 01 // AUDIO DSP',
+      title: 'NIRDHVANI — Throat-Mic Active Noise Cancellation',
+      category: 'REAL-TIME AUDIO PROCESSING & TINYML',
+      status: 'PROTOTYPE BUILT & TESTED',
       visual: 'assets/projects/nirdhvani_visual.jpg',
       visualType: 'cover',
-      description: 'Engineered a throat-contact piezo transducer ANC system specifically for 120dB+ battlefield artillery noise. Features an NLMS adaptive filter executing on isolated ESP32 Core 1 paired with an on-chip TinyML neural network (8-in, 16-ReLU, 5-out) dynamically tuning filter step sizes to achieve zero divergence during transient muzzle blasts.',
+      description: 'Built a low-cost throat-contact piezo headset that isolates clear speech in 120dB+ high-noise environments. Runs an adaptive noise cancellation filter on dual-core ESP32 firmware with a lightweight TinyML model tuning filter convergence in real time.',
       specs: [
-        'BOM < ₹780 ($9.40)',
+        'BOM < ₹780 (~$9.40)',
         '15+ Hour Battery Life',
-        'Soft-Tanh Blast Limiter',
-        'Geigel Double-Talk Detector',
+        'Impulse Noise Limiter',
+        'Voice Activity Detector',
         '120dB+ Noise Attenuation',
-        'Zero Divergence Adaptation'
+        'Real-Time ESP32 Core 1'
       ],
-      tags: ['C / C++', 'ESP32 Dual-Core', 'FreeRTOS', 'TinyML', 'Adaptive DSP', 'NLMS Filter', 'ADC/DAC'],
+      tags: ['C / C++', 'ESP32 Dual-Core', 'FreeRTOS', 'TinyML', 'Audio DSP', 'NLMS Filter', 'ADC/DAC'],
       repoUrl: 'https://github.com/gangasagar5928/NIRDHVANI',
       liveUrl: null
     },
     p2: {
-      designation: 'ORBIT 02 // SUBSEA HYDROACOUSTIC CORRIDOR',
-      title: 'VARUNA-SDS — Software-Defined Sonar Payload',
-      category: 'SUBSEA ACOUSTICS & AUV NAVIGATION',
-      status: 'AUV INTEGRATION READY',
+      designation: 'PROJECT 02 // UNDERWATER SONAR',
+      title: 'VARUNA-SDS — Underwater Sonar System',
+      category: 'EMBEDDED SIGNAL PROCESSING',
+      status: 'HARDWARE PROTOTYPE',
       visual: 'assets/projects/varuna_visual.jpg',
       visualType: 'cover',
-      description: 'Software-defined hydroacoustic sonar payload engineered for Autonomous Underwater Vehicles (AUVs). Generates 10–100kHz Linear Frequency Modulated (LFM) chirp sweeps via DMA-driven DAC direct digital synthesis. Delivers 7.6 cm range resolution (50x resolution gain over fixed-frequency pingers) with real-time matched filtering.',
+      description: 'Software-defined sonar built for autonomous underwater robots using STM32 DMA-driven DAC signal sweeps (10–100kHz). Achieves 7.6 cm distance accuracy—50x sharper than standard fixed-frequency pingers—with real-time matched filtering.',
       specs: [
-        '10–100kHz LFM Chirps',
-        '7.6 cm Range Resolution',
-        '50x Pinger Resolution Gain',
-        'DMA-driven DAC Waveform',
+        '10–100kHz Signal Sweeps',
+        '7.6 cm Range Accuracy',
+        '50x Higher Resolution',
+        'DMA Hardware Output',
         'Tukey / Hann Windowing',
-        'UART Real-Time Telemetry'
+        'UART Data Streaming'
       ],
-      tags: ['STM32', 'ESP32', 'DMA / DAC', 'Signal Processing', 'Acoustic Physics', 'C++'],
+      tags: ['STM32', 'ESP32', 'DMA / DAC', 'Signal Processing', 'Embedded C++'],
       repoUrl: 'https://github.com/gangasagar5928/VARUNA-SDS',
       liveUrl: null
     },
     p3: {
-      designation: 'ORBIT 03 // ATMOSPHERIC TELEMETRY CORRIDOR',
-      title: 'SkyGuard AI — Weather Station Anomaly Engine',
-      category: 'EDGE ML & ANOMALY DETECTION',
+      designation: 'PROJECT 03 // IOT & ML',
+      title: 'SkyGuard AI — Weather Sensor Monitoring',
+      category: 'IOT ANOMALY DETECTION & ML',
       status: 'PRODUCTION READY',
       visual: 'assets/projects/skyguard_logo.png',
       visualType: 'contain',
-      description: 'Predictive maintenance and sensor failure anomaly detection engine for Automatic Weather Stations (AWS). Combines isolation forests, seasonal autoencoders, and statistical thresholding into a 5-in-1 hybrid pipeline synchronized with edge C99 firmware over low-overhead WebSockets.',
+      description: 'Detects faulty readings and predicts maintenance needs for automated weather stations in real time. Pairs a 5-model machine learning backend (FastAPI + WebSockets) with lightweight C99 firmware on ESP32 sensors.',
       specs: [
-        '5-in-1 Hybrid ML Engine',
-        'Edge C99 / ESP32 Core',
-        'FastAPI WebSockets Streaming',
-        'Predictive Sensor Diagnostics',
-        'Sub-second Anomaly Alerts',
-        'Low-bandwidth Edge Protocol'
+        '5-Model ML Pipeline',
+        'C99 / ESP32 Firmware',
+        'FastAPI WebSockets',
+        'Predictive Maintenance',
+        'Sub-Second Alerts',
+        'Low-Bandwidth IoT'
       ],
-      tags: ['Python 3.12', 'scikit-learn', 'ESP32 / C99', 'FastAPI', 'WebSockets', 'Predictive Maintenance'],
+      tags: ['Python 3.12', 'scikit-learn', 'ESP32 / C99', 'FastAPI', 'WebSockets'],
       repoUrl: 'https://github.com/Priyanshu9040/Skyguard-AI',
       liveUrl: null
     },
     p4: {
-      designation: 'ORBIT 04 // NEURAL COGNITION CORRIDOR',
+      designation: 'PROJECT 04 // ON-DEVICE AI',
       title: 'Eloqui — 100% Offline AI Speaking Coach',
-      category: 'ON-DEVICE AI & SPEECH PROCESSING',
+      category: 'MOBILE APP & ON-DEVICE AI',
       status: '100% OFFLINE ON ANDROID',
       visual: 'assets/projects/eloqui_logo.png',
       visualType: 'contain',
-      description: 'Runs complete local generative LLM inference (llama.cpp), speech recognition (Whisper.cpp), and neural voice synthesis (Piper TTS) simultaneously on consumer Android hardware without cloud dependencies. Solved multi-model RAM cliffs using deterministic native C++ memory management.',
+      description: 'Android IELTS/TOEFL speaking practice app running speech-to-text (Whisper), a local LLM (llama.cpp), and voice synthesis (Piper TTS) completely offline via native C++ FFI. Managed model loading to keep peak RAM under 1.2GB without crashes.',
       specs: [
-        'Peak RAM < 1.2GB Guaranteed',
-        'Zero-RAM-Cliff Lifecycle',
+        'Peak RAM < 1.2GB',
+        'Zero Cloud API Costs',
         'llama.cpp + Whisper + Piper',
         'Native C++ FFI Bindings',
         '25 Passing Unit Tests',
-        'IELTS / TOEFL Scoring Matrix'
+        'IELTS / TOEFL Practice'
       ],
-      tags: ['Flutter / Dart', 'C++ Native FFI', 'llama.cpp GGUF', 'Whisper.cpp STT', 'Piper TTS', 'Android'],
+      tags: ['Flutter / Dart', 'C++ Native FFI', 'llama.cpp', 'Whisper.cpp', 'Piper TTS', 'Android'],
       repoUrl: 'https://github.com/gangasagar5928/Eloqui',
       liveUrl: null
     },
     p5: {
-      designation: 'ORBIT 05 // DEFENSE RELOCATION CORRIDOR',
-      title: 'Fauji Niwas — Cantonment Relocation Network',
-      category: 'ENCRYPTED MILITARY HOUSING PLATFORM',
+      designation: 'PROJECT 05 // WEB PLATFORM',
+      title: 'Fauji Niwas — Cantonment Housing Network',
+      category: 'ENCRYPTED HOUSING WEB APP',
       status: 'DEPLOYED & LIVE ON FIREBASE',
       visual: 'assets/projects/faujiniwas_logo.png',
       visualType: 'contain',
-      description: 'Founder & Lead Architect. Secure, zero-brokerage relocation platform serving Indian Armed Forces personnel moving across 9 Cantonment zones throughout India. Engineered client-side hybrid cryptography (AES-256-GCM + RSA-OAEP) with zero-PII exposure on cloud backends, deployed on Firebase with granular security rules.',
+      description: 'Founder & Lead Developer. Zero-brokerage housing and relocation web app built for Indian Armed Forces personnel across 9 Cantonment cities. Uses client-side encryption (AES-256-GCM + RSA-OAEP) so personal contact info never sits unencrypted on the server.',
       specs: [
         'AES-256-GCM + RSA-OAEP',
-        '9 Cantonment Zones Across India',
-        'Zero-PII Backend Exposure',
-        'Firebase Hosting & Firestore',
-        'RBAC Security Rules',
-        'Zero Civilian Broker Fees'
+        '9 Cantonment Cities',
+        'End-to-End Encrypted',
+        'Firebase Hosting & Auth',
+        'Firestore Security Rules',
+        'Zero Broker Fees'
       ],
-      tags: ['React 18', 'Vite', 'Tailwind CSS', 'Firebase Firestore', 'Firebase Hosting', 'Client Cryptography'],
+      tags: ['React 18', 'Vite', 'Tailwind CSS', 'Firebase Firestore', 'Firebase Hosting', 'Encryption'],
       repoUrl: 'https://github.com/gangasagar5928/faujiniwas',
       liveUrl: 'https://faujiniwas.web.app',
-      liveText: 'Launch faujiniwas.web.app ↗'
+      liveText: 'Open faujiniwas.web.app ↗'
     },
     p6: {
-      designation: 'ORBIT 06 // B2B COMMERCIAL CORRIDOR',
+      designation: 'PROJECT 06 // FULL-STACK + MOBILE',
       title: 'ScrapMandi — B2B Industrial Scrap Marketplace',
-      category: 'FINTECH & INDUSTRIAL LOGISTICS',
+      category: 'B2B MARKETPLACE & PAYMENTS',
       status: 'DEPLOYED & LIVE ON FIREBASE',
-      visual: 'assets/projects/faujiniwas_logo.png', // Fallback
+      visual: 'assets/projects/faujiniwas_logo.png',
       visualType: 'contain',
-      description: 'Founder & Full-Stack Engineer. Enterprise B2B scrap exchange marketplace connecting verified industrial suppliers with certified scrap processors. Integrates server-side Razorpay webhook validation, signed escrow releases, and cross-platform Flutter Android client.',
+      description: 'Founder & Full-Stack Engineer. B2B marketplace connecting verified industrial scrap sellers and bulk recycling buyers. Built with 39 React components (7,000+ lines), server-side Razorpay escrow webhooks via Cloud Functions, and a Flutter Android app.',
       specs: [
         '7,000+ Lines / 39 Components',
-        'Razorpay Escrow Webhook Verification',
-        '10 Collections with Strict RBAC',
+        'Razorpay Escrow Webhooks',
+        '10 RBAC Collections',
         '3-ABI Flutter Android APK',
-        'Client-side Image Compression',
-        '7 Regional Languages + A11y'
+        'Client Image Compression',
+        '7 Regional Languages'
       ],
       tags: ['React 18', 'Vite', 'Firebase Functions', 'Razorpay API', 'Flutter Android', 'Tailwind CSS'],
       repoUrl: 'https://github.com/gangasagar5928/ScrapMandi',
       liveUrl: 'https://scrapmandi.web.app',
-      liveText: 'Launch scrapmandi.web.app ↗'
+      liveText: 'Open scrapmandi.web.app ↗'
     },
     p7: {
-      designation: 'ORBIT 07 // CELESTIAL EPHEMERIS CORRIDOR',
-      title: 'Dharma Daily — Offline Astronomical Panchang',
-      category: 'ASTRONOMICAL MATH & OFFLINE MOBILE',
+      designation: 'PROJECT 07 // MOBILE APP',
+      title: 'Dharma Daily — Offline Panchang & Scriptures App',
+      category: 'OFFLINE MOBILE & ALGORITHMS',
       status: '100% OFFLINE ON ANDROID',
       visual: 'assets/projects/dharma_daily_logo.png',
       visualType: 'contain',
-      description: 'High-precision offline Android application computing real-time Vedic astronomical coordinates (Tithi, Nakshatra, Yoga, Karana, Rahu Kaal) using mathematical trigonometric algorithms. Contains complete verified 360KB+ corpus of ancient texts without network queries.',
+      description: '100% offline Android app computing daily Vedic calendar dates (Tithi, Nakshatra, Yoga, Karana, Rahu Kaal) with pure math algorithms and an embedded 360KB+ verified scripture library—requiring zero internet access.',
       specs: [
-        '100% Offline Mobile Engine',
-        '360KB+ Verified JSON Corpus',
-        'Pure Astronomical Trigonometry',
+        '100% Offline Mobile App',
+        '360KB+ Verified JSON Data',
+        'Calendar Math Algorithms',
         '700 Bhagavad Gita Verses',
         '4 Vedas & Yoga Sutras',
-        'Zero Cloud Telemetry'
+        'Multi-Language Support'
       ],
-      tags: ['Flutter / Dart', 'Astronomical Algorithms', 'JSON Architecture', 'Android', 'Offline First'],
+      tags: ['Flutter / Dart', 'Math Algorithms', 'JSON Data', 'Android', 'Offline First'],
       repoUrl: 'https://github.com/gangasagar5928/Dharma-Daily',
       liveUrl: null
     },
     satellite: {
-      designation: 'TELEMETRY BEACON // SUBSPACE RELAY',
-      title: 'Subspace Transceiver & Communications Relay',
-      category: 'DIRECT CONTACT & TRANSMISSION FREQUENCIES',
-      status: 'TRANSMISSION CHANNELS OPEN',
+      designation: 'CONTACT & LINKS',
+      title: 'Get in Touch — Direct Contact Links',
+      category: 'EMAIL, WHATSAPP, GITHUB & LINKEDIN',
+      status: 'OPEN TO OPPORTUNITIES',
       visual: 'assets/projects/faujiniwas_logo.png',
       visualType: 'contain',
-      description: 'High-gain communications satellite maintaining continuous hailing frequencies. Connect directly for hardware security research, tactical defense engineering partnerships, and mission-critical consulting.',
+      description: 'Available for embedded systems, hardware security, full-stack web, and on-device AI internships or engineering roles. Reach out directly via email, WhatsApp, or LinkedIn.',
       specs: [
         'Email: singhamankumar.5928@gmail.com',
         'WhatsApp: Contact on WhatsApp',
         'GitHub: github.com/gangasagar5928',
         'LinkedIn: linkedin.com/in/gangasagar5928',
-        'Location: Greater Noida, UP 201310',
-        'Status: Active & Available'
+        'Location: Greater Noida, UP, India',
+        'Status: Available for Internships'
       ],
-      tags: ['Direct Email', 'WhatsApp Instant', 'GitHub Repos', 'LinkedIn Profile', 'Subspace Beam'],
+      tags: ['Email', 'WhatsApp', 'GitHub', 'LinkedIn', 'Resume PDF'],
       repoUrl: 'https://github.com/gangasagar5928',
       liveUrl: 'mailto:singhamankumar.5928@gmail.com',
-      liveText: 'Send Direct Email ↗'
+      liveText: 'Send Email ↗'
     }
   };
 
@@ -360,8 +360,8 @@
     {
       id: 'p1',
       name: 'NIRDHVANI',
-      orbit: 'ORBIT 01',
-      category: 'Tactical Acoustic DSP',
+      orbit: 'PROJECT 01',
+      category: 'Audio Noise Cancellation',
       radius: 125,
       size: 13,
       speed: 0.022,
@@ -373,8 +373,8 @@
     {
       id: 'p2',
       name: 'VARUNA-SDS',
-      orbit: 'ORBIT 02',
-      category: 'Subsea Hydroacoustics',
+      orbit: 'PROJECT 02',
+      category: 'Underwater Sonar',
       radius: 180,
       size: 15,
       speed: 0.017,
@@ -387,8 +387,8 @@
     {
       id: 'p3',
       name: 'SkyGuard AI',
-      orbit: 'ORBIT 03',
-      category: 'Weather Anomaly Engine',
+      orbit: 'PROJECT 03',
+      category: 'Weather Sensor ML',
       radius: 235,
       size: 18,
       speed: 0.013,
@@ -402,8 +402,8 @@
     {
       id: 'p4',
       name: 'Eloqui',
-      orbit: 'ORBIT 04',
-      category: 'Offline AI Speaking Coach',
+      orbit: 'PROJECT 04',
+      category: 'Offline AI Speech Coach',
       radius: 290,
       size: 16,
       speed: 0.010,
@@ -414,8 +414,8 @@
     {
       id: 'p5',
       name: 'Fauji Niwas',
-      orbit: 'ORBIT 05',
-      category: 'Military Relocation Platform',
+      orbit: 'PROJECT 05',
+      category: 'Encrypted Housing App',
       radius: 350,
       size: 18,
       speed: 0.0075,
@@ -427,8 +427,8 @@
     {
       id: 'p6',
       name: 'ScrapMandi',
-      orbit: 'ORBIT 06',
-      category: 'B2B Scrap Marketplace',
+      orbit: 'PROJECT 06',
+      category: 'B2B Marketplace',
       radius: 415,
       size: 22,
       speed: 0.0055,
@@ -440,8 +440,8 @@
     {
       id: 'p7',
       name: 'Dharma Daily',
-      orbit: 'ORBIT 07',
-      category: 'Astronomical Panchang',
+      orbit: 'PROJECT 07',
+      category: 'Offline Calendar App',
       radius: 475,
       size: 16,
       speed: 0.0040,
@@ -451,9 +451,9 @@
     },
     {
       id: 'satellite',
-      name: 'Subspace Relay',
-      orbit: 'RELAY BEACON',
-      category: 'Communications Transceiver',
+      name: 'Contact Me',
+      orbit: 'CONTACT',
+      category: 'Email, WhatsApp & Profiles',
       radius: 535,
       size: 9,
       speed: 0.0028,
@@ -536,7 +536,7 @@
     cosmosCtx.fillText('☀️ AMAN KUMAR SINGH', 0, sunRadius + 20);
     cosmosCtx.font = '500 9px "JetBrains Mono", monospace';
     cosmosCtx.fillStyle = '#94a3b8';
-    cosmosCtx.fillText('CENTRAL STAR // BIO', 0, sunRadius + 32);
+    cosmosCtx.fillText('ABOUT ME // OVERVIEW', 0, sunRadius + 32);
 
     // 3. Draw Orbiting Celestial Bodies
     for (const p of PLANET_CONFIGS) {
@@ -663,7 +663,7 @@
     // Check Sun first
     const distToSun = Math.hypot(simPos.x, simPos.y);
     if (distToSun <= 45) {
-      return { id: 'sun', name: 'Aman Kumar Singh', orbit: 'CENTRAL STAR', category: 'Hardware Security & Tactical DSP' };
+      return { id: 'sun', name: 'Aman Kumar Singh', orbit: 'ABOUT ME', category: 'Embedded Systems & Full-Stack Engineer' };
     }
 
     // Check Planets
@@ -794,7 +794,7 @@
     const speedStr = `${speedMultiplier.toFixed(1)}x`;
     const zoomPct = `${Math.round(targetZoom * 100)}%`;
     const statusStr = isPaused ? 'PAUSED' : 'ACTIVE';
-    telemetryText.textContent = `VELOCITY: ${speedStr} // ZOOM: ${zoomPct} // ORBITS: ${statusStr}`;
+    telemetryText.textContent = `SPEED: ${speedStr} // ZOOM: ${zoomPct} // ${statusStr}`;
   }
 
   if (playBtn) {
@@ -1063,7 +1063,7 @@
     audioToggleBtn.addEventListener('click', () => {
       const isMuted = audio.toggleMute();
       updateAudioButtonUI();
-      showToast(isMuted ? 'Audio effects muted' : 'Audio telemetry enabled');
+      showToast(isMuted ? 'Sound effects muted' : 'Sound effects enabled');
     });
     updateAudioButtonUI();
   }
@@ -1095,18 +1095,18 @@
         await navigator.clipboard.writeText(emailVal);
         if (copyBtnText) copyBtnText.textContent = 'COPIED!';
         audio.playSuccess();
-        showToast('Subspace Email copied to clipboard');
+        showToast('Email copied to clipboard');
         setTimeout(() => {
           if (copyBtnText) copyBtnText.textContent = 'Copy';
         }, 2200);
       } catch (err) {
         // Fallback
-        showToast(`Frequency: ${emailVal}`);
+        showToast(`Email: ${emailVal}`);
       }
     });
   }
 
-  // Subspace Transmission Form
+  // Contact Form
   const transmissionForm = document.getElementById('transmission-form');
   const transmissionStatus = document.getElementById('transmission-status');
 
@@ -1120,12 +1120,12 @@
 
       audio.playSuccess();
       if (transmissionStatus) {
-        transmissionStatus.textContent = '✓ TRANSMISSION PACKET PREPARED // OPENING COMMS LINK...';
+        transmissionStatus.textContent = '✓ OPENING YOUR EMAIL CLIENT...';
       }
 
       // Prepare mailto link fallback
-      const subject = encodeURIComponent(`[COSMOS TRANSMISSION] ${objective} from ${callsign}`);
-      const body = encodeURIComponent(`Callsign: ${callsign}\nSubspace Email: ${email}\nObjective: ${objective}\n\nTransmission:\n${message}`);
+      const subject = encodeURIComponent(`[Portfolio Inquiry] ${objective} from ${callsign}`);
+      const body = encodeURIComponent(`Name: ${callsign}\nEmail: ${email}\nInquiry Type: ${objective}\n\nMessage:\n${message}`);
       
       setTimeout(() => {
         window.location.href = `mailto:singhamankumar.5928@gmail.com?subject=${subject}&body=${body}`;
@@ -1235,14 +1235,14 @@
   };
 
   const repoDescriptions = {
-    'gangasagar5928.github.io': 'Cosmos OS portfolio website showcasing hardware security architectures and DSP pipelines.',
-    'NIRDHVANI': 'Tactical dual-sensor adaptive noise cancellation for 120dB+ battlefield artillery noise using throat piezo.',
-    'faujiniwas': 'Zero-brokerage relocation network for Indian Armed Forces personnel across 9 Cantonment zones.',
-    'Eloqui': '100% offline AI speaking coach running Whisper STT + llama.cpp + Piper TTS via native C++ FFI.',
-    'ScrapMandi': 'B2B scrap exchange marketplace connecting verified industrial vendors with Razorpay escrow verification.',
-    'VARUNA-SDS': 'Software-Defined Subsea Acoustic Waveform Synthesizer with real-time DDS & LFM chirp modulation.',
-    'Dharma-Daily': '100% offline Vedic Panchang & scriptures app with astronomical calculations and 360KB+ verified data.',
-    'Skyguard-AI': 'Intelligent real-time anomaly detection & predictive maintenance for AWS weather stations.'
+    'gangasagar5928.github.io': 'Personal portfolio website showcasing embedded hardware, audio/sonar DSP, and full-stack apps.',
+    'NIRDHVANI': 'Low-cost throat-mic active noise cancellation headset for 120dB+ high-noise environments.',
+    'faujiniwas': 'Zero-brokerage housing web app for Indian Armed Forces personnel across 9 Cantonment cities.',
+    'Eloqui': '100% offline AI speaking coach running Whisper STT + llama.cpp + Piper TTS via C++ FFI.',
+    'ScrapMandi': 'B2B scrap marketplace connecting verified vendors and buyers with Razorpay escrow verification.',
+    'VARUNA-SDS': 'Software-defined underwater sonar system with STM32 DMA/DAC frequency sweeps.',
+    'Dharma-Daily': '100% offline Android app with Vedic calendar math and 360KB+ verified scripture library.',
+    'Skyguard-AI': 'Real-time weather station anomaly detection & predictive maintenance using ML and C99 firmware.'
   };
 
   async function syncLiveGitHubData() {
