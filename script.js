@@ -174,6 +174,26 @@
       repoUrl: 'https://github.com/gangasagar5928/Dharma-Daily',
       liveUrl: null
     },
+    p8: {
+      designation: 'PROJECT 08 // 5G/6G PHY',
+      title: 'NVIDIA 6G Research Lab — CPU-Only PHY Simulator',
+      category: 'WIRELESS PHY SIMULATION & NVIDIA SIONNA',
+      status: '79 PASSING TESTS (CPU-ONLY)',
+      visual: 'assets/projects/nvidia_6g_visual.jpg',
+      visualType: 'cover',
+      description: 'Independent 5G/6G baseband PHY simulator built from first principles on CPU-only hardware and cross-validated against NVIDIA Sionna. Models QAM, OFDM, 2x2 MIMO, LS/LMMSE channel estimation, and RF synchronization/impairment recovery across 79 passing tests.',
+      specs: [
+        'SISO & 2x2 MIMO-OFDM',
+        'LS / LMMSE Channel Est',
+        'Schmidl-Cox + CFO/SFO Sync',
+        'Wiener PN & IQ Recovery',
+        'Sionna 2.2.1 Cross-Checked',
+        '79 Passing Pytest Cases'
+      ],
+      tags: ['Python 3.11', 'NumPy / SciPy', 'PyTorch CPU', 'NVIDIA Sionna', 'Wireless PHY'],
+      repoUrl: 'https://github.com/gangasagar5928/nvidia-6g-research-lab',
+      liveUrl: null
+    },
     satellite: {
       designation: 'CONTACT & LINKS',
       title: 'Get in Touch — Direct Contact Links',
@@ -450,11 +470,25 @@
       glowColor: 'rgba(59, 130, 246, 0.45)'
     },
     {
+      id: 'p8',
+      name: '6G PHY Lab',
+      orbit: 'PROJECT 08',
+      category: '5G/6G Wireless PHY',
+      radius: 530,
+      size: 16,
+      speed: 0.0034,
+      angle: Math.random() * Math.PI * 2,
+      color: '#00e5a3',
+      glowColor: 'rgba(0, 229, 163, 0.45)',
+      ring: true,
+      ringColor: 'rgba(0, 229, 163, 0.4)'
+    },
+    {
       id: 'satellite',
       name: 'Contact Me',
       orbit: 'CONTACT',
       category: 'Email, WhatsApp & Profiles',
-      radius: 535,
+      radius: 585,
       size: 9,
       speed: 0.0028,
       angle: Math.random() * Math.PI * 2,
@@ -1242,7 +1276,8 @@
     'ScrapMandi': 'B2B scrap marketplace connecting verified vendors and buyers with Razorpay escrow verification.',
     'VARUNA-SDS': 'Software-defined underwater sonar system with STM32 DMA/DAC frequency sweeps.',
     'Dharma-Daily': '100% offline Android app with Vedic calendar math and 360KB+ verified scripture library.',
-    'Skyguard-AI': 'Real-time weather station anomaly detection & predictive maintenance using ML and C99 firmware.'
+    'Skyguard-AI': 'Real-time weather station anomaly detection & predictive maintenance using ML and C99 firmware.',
+    'nvidia-6g-research-lab': 'Independent CPU-only 5G/6G baseband PHY simulator (QAM, OFDM, 2x2 MIMO, LS/LMMSE, RF sync) cross-validated against NVIDIA Sionna.'
   };
 
   async function syncLiveGitHubData() {

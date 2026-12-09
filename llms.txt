@@ -27,6 +27,7 @@
 - **Eloqui**: 100% offline local AI speaking coach running llama.cpp, Whisper.cpp STT, and Piper TTS via native C++ FFI bindings on Android with deterministic zero-RAM-cliff lifecycle (Peak RAM < 1.2GB). Repository: https://github.com/gangasagar5928/Eloqui
 - **SkyGuard AI**: Real-time Automatic Weather Station anomaly detection engine pairing a 5-in-1 hybrid ML engine with edge C99/ESP32 core streaming WebSockets. Repository: https://github.com/Priyanshu9040/Skyguard-AI
 - **Dharma Daily**: 100% offline Android application with astronomical Vedic Panchang calculations and 360KB+ verified scriptural corpus. Repository: https://github.com/gangasagar5928/Dharma-Daily
+- **NVIDIA 6G Research Lab**: Independent CPU-only 5G/6G baseband PHY simulator (QAM, OFDM, 2x2 MIMO, LS/LMMSE, sync/RF impairments) cross-validated against NVIDIA Sionna with 79 passing tests. Repository: https://github.com/gangasagar5928/nvidia-6g-research-lab
 
 ## Core Technical Arsenal
 - Languages: C99 / C++, Python 3.12, Dart, JavaScript (ES6+), TypeScript, HTML5 / CSS3
