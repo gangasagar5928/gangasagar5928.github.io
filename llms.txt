@@ -21,6 +21,7 @@
 - [Dharma Daily](https://github.com/gangasagar5928/Dharma-Daily): 100% offline Android application with astronomical Panchang calculations and 360KB+ verified scriptural corpus.
 - [VARUNA-SDS](https://github.com/gangasagar5928/VARUNA-SDS): Software-defined sonar payload for Autonomous Underwater Vehicles (AUVs) with 10–100kHz LFM chirp sweeps.
 - [SkyGuard AI](https://github.com/Priyanshu9040/Skyguard-AI): Automatic Weather Station anomaly detection engine with 5-in-1 hybrid ML pipeline.
+- [NVIDIA 6G Research Lab](https://github.com/gangasagar5928/nvidia-6g-research-lab): Independent CPU-only 5G/6G baseband PHY simulator (QAM, OFDM, 2x2 MIMO, LS/LMMSE, sync/RF impairments) cross-validated against NVIDIA Sionna with 79 passing tests.
 
 ## Academic & Institutional Affiliation
 - Institution: Galgotias College of Engineering & Technology (AKTU)

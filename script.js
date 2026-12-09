@@ -421,6 +421,7 @@
     'VARUNA-SDS': 'Software-Defined Subsea Acoustic Waveform Synthesizer with real-time DDS & LFM chirp modulation.',
     'Dharma-Daily': '100% offline Vedic Panchang & scriptures app with astronomical calculations and 360KB+ verified data.',
     'Skyguard-AI': 'Intelligent real-time anomaly detection & predictive maintenance for AWS weather stations.',
+    'nvidia-6g-research-lab': 'Independent CPU-only 5G/6G baseband PHY simulator (QAM, OFDM, 2x2 MIMO, LS/LMMSE, RF sync) cross-validated against NVIDIA Sionna.',
     'agastya-galvanic-system': 'Biodegradable, non-lithium earthen solid-state primary battery with sub-volt energy harvesting for micro-sensors.',
     'cyber-physical-arghatta': 'Self-powered run-of-river hydrokinetic edge telemetry node utilizing Piṅgala telecom & water wheel architecture.',
     'pancha-mahabhuta-microgrid': 'Hybrid microbial fuel cell & photovoltaic energy harvesting architecture for agricultural IoT.',
