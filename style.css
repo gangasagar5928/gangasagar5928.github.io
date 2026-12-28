@@ -489,7 +489,8 @@ body.mode-cosmos .hud-nav {
   inset: 0;
   width: 100vw;
   height: 100vh;
-  z-index: 10;
+  z-index: 30;
+  background: #02040a;
   display: block;
   opacity: 1;
   pointer-events: auto;
@@ -824,16 +825,21 @@ body.mode-cosmos .starfield-canvas {
   position: relative;
   width: 100%;
   z-index: 20;
-  display: none;
-  opacity: 0;
+  display: block;
+  opacity: 1;
   padding-top: calc(var(--hud-height) + 2rem);
   padding-bottom: 4rem;
   transition: opacity 0.3s ease;
 }
 
+body.mode-cosmos .grid-view-wrapper {
+  pointer-events: none;
+}
+
 body.mode-grid .grid-view-wrapper {
   display: block;
   opacity: 1;
+  pointer-events: auto;
 }
 
 .grid-container {
