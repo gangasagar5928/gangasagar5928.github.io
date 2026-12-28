@@ -414,19 +414,22 @@
 
   const repoDescriptions = {
     'gangasagar5928.github.io': 'Personal engineering portfolio website showcasing hardware architectures, DSP pipelines, and embedded systems.',
-    'NIRDHVANI': 'Tactical dual-sensor adaptive noise cancellation for 120dB+ battlefield artillery noise using throat piezo.',
-    'faujiniwas': 'Zero-brokerage relocation network for Indian Armed Forces personnel across 9 Cantonment zones.',
-    'Eloqui': '100% offline AI speaking coach running Whisper STT + llama.cpp + Piper TTS via native C++ FFI on Android.',
-    'ScrapMandi': 'B2B scrap exchange marketplace connecting verified industrial vendors and dealers with Razorpay escrow verification.',
-    'VARUNA-SDS': 'Software-Defined Subsea Acoustic Waveform Synthesizer with real-time DDS & LFM chirp modulation.',
-    'Dharma-Daily': '100% offline Vedic Panchang & scriptures app with astronomical calculations and 360KB+ verified data.',
+    'NIRDHVANI': 'Tactical dual-sensor adaptive noise cancellation for 120dB+ battlefield artillery noise using throat piezo & TinyML.',
+    'faujiniwas': 'Zero-brokerage housing & transit relocation network for Indian Armed Forces personnel across 62+ military cantonments.',
+    'Eloqui': '100% offline AI speaking coach running Whisper STT + llama.cpp + Piper TTS via native C++ FFI on Android (46/46 tests).',
+    'ScrapMandi': 'B2B scrap exchange marketplace connecting verified Delhi NCR vendors and steel mills with Razorpay escrow verification.',
+    'VARUNA-SDS': 'Software-Defined Subsea Acoustic Waveform Synthesizer with real-time DDS & LFM chirp modulation (7.6 cm resolution).',
+    'Dharma-Daily': '100% offline Vedic Panchang (455-day Drik Siddhanta calendar) & scriptures app with 360KB+ verified data.',
     'Skyguard-AI': 'Intelligent real-time anomaly detection & predictive maintenance for AWS weather stations.',
-    'nvidia-6g-research-lab': 'Independent CPU-only 5G/6G baseband PHY simulator (QAM, OFDM, 2x2 MIMO, LS/LMMSE, RF sync) cross-validated against NVIDIA Sionna.',
-    'agastya-galvanic-system': 'Biodegradable, non-lithium earthen solid-state primary battery with sub-volt energy harvesting for micro-sensors.',
-    'cyber-physical-arghatta': 'Self-powered run-of-river hydrokinetic edge telemetry node utilizing Piṅgala telecom & water wheel architecture.',
-    'pancha-mahabhuta-microgrid': 'Hybrid microbial fuel cell & photovoltaic energy harvesting architecture for agricultural IoT.',
-    'surya-siddhanta-tracker': 'Sensorless deterministic dual-axis solar tracker driven by astronomical algorithms of Surya Siddhanta.',
-    'vedic-spire-electrodynamics': 'High-frequency impulse surge dissipation and non-ionizing grounding beds for infrastructure.'
+    'ZOG-AI': 'RadZero: In-situ radiation fault-tolerant runtime for COTS edge AI in spacecraft ADCS (<1ms CUDA healing, 52/52 tests).',
+    'Campus_Mate-AI': 'Autonomous Academic & Placement Twin Agent built on Fetch.ai uAgents v0.26.1 & ACP 0.3.0 (29/29 tests).',
+    'GEI-Portal-Campus-Resource-Event-Management': 'GCET Student Council SPA & PWA managing campus resources, event requisitions, and 21 clubs.',
+    'scriptus-pr-club': 'Official Next.js 14 & Cloudflare Workers platform for Scriptus, the student-run PR Club at GCET.',
+    'agastya-galvanic-system': 'Biodegradable, non-lithium earthen solid-state primary battery with <0.9V cold-start & 5.0V regulated rail.',
+    'cyber-physical-arghatta': 'Self-powered run-of-river hydrokinetic edge telemetry node utilizing Piṅgala (7,4) FEC channel coding.',
+    'pancha-mahabhuta-microgrid': 'Hybrid microbial fuel cell & photovoltaic micro-energy harvesting architecture for zero-maintenance agri-IoT.',
+    'surya-siddhanta-tracker': 'Sensorless deterministic dual-axis solar tracker driven by integer astronomical algorithms of Surya Siddhanta.',
+    'vedic-spire-electrodynamics': 'High-frequency impulse surge dissipation and non-ionizing mineralized grounding beds for infrastructure.'
   };
 
   async function syncGitHubData() {
@@ -434,15 +437,15 @@
     try {
       const [userRes, reposRes] = await Promise.all([
         fetch('https://api.github.com/users/gangasagar5928'),
-        fetch('https://api.github.com/users/gangasagar5928/repos?sort=updated&per_page=20')
+        fetch('https://api.github.com/users/gangasagar5928/repos?sort=updated&per_page=30')
       ]);
 
       if (userRes.ok) {
         const user = await userRes.json();
         const reposCountEl = document.getElementById('gh-repos-count');
         const repoCountTitle = document.getElementById('repo-count-title');
-        if (reposCountEl) reposCountEl.textContent = user.public_repos || '14';
-        if (repoCountTitle) repoCountTitle.textContent = (user.public_repos ? user.public_repos - 1 : '13');
+        if (reposCountEl) reposCountEl.textContent = user.public_repos || '17';
+        if (repoCountTitle) repoCountTitle.textContent = (user.public_repos ? user.public_repos - 1 : '16');
       }
 
       if (reposRes.ok) {

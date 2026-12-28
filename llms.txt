@@ -13,15 +13,23 @@
 
 ## Featured Engineering Projects
 - [NIRDHVANI](https://github.com/gangasagar5928/NIRDHVANI): Tactical throat-acoustic adaptive noise cancellation for 120dB+ battlefield noise using dual-core ESP32 FreeRTOS and TinyML.
-- [Fauji Niwas](https://faujiniwas.web.app): Privacy-first relocation platform serving Armed Forces personnel across 9 Cantonment zones with client-side AES-256-GCM + RSA-OAEP encryption.
+- [Fauji Niwas](https://faujiniwas.web.app): Privacy-first relocation platform serving Armed Forces personnel across 62+ military cantonments with client-side AES-256-GCM + RSA-OAEP encryption.
 - [ScrapMandi](https://scrapmandi.web.app): B2B industrial scrap exchange platform with Cloud Functions Razorpay escrow verification and Flutter Android application.
-- [Eloqui](https://github.com/gangasagar5928/Eloqui): 100% offline local AI speaking coach running llama.cpp, Whisper STT, and Piper TTS via C++ FFI bindings on Android.
+- [Eloqui](https://github.com/gangasagar5928/Eloqui): 100% offline local AI speaking coach running llama.cpp, Whisper STT, and Piper TTS via C++ FFI bindings on Android (46/46 passing tests).
+- [ZOG-AI (RadZero)](https://github.com/gangasagar5928/ZOG-AI): Physics-aware in-situ radiation fault-tolerant runtime for COTS edge AI in spacecraft ADCS (<1ms CUDA healing, 52/52 tests).
+- [CampusMate AI](https://github.com/gangasagar5928/Campus_Mate-AI): Autonomous Academic & Placement Twin Agent on Fetch.ai uAgents v0.26.1 and ACP 0.3.0 (29/29 tests).
+- [GEI Portal](https://github.com/gangasagar5928/GEI-Portal-Campus-Resource-Event-Management): GCET Student Council Campus Resource & Event Management SPA/PWA for 21 clubs.
+- [Scriptus PR Club](https://github.com/gangasagar5928/scriptus-pr-club): Official Next.js 14 & Cloudflare Workers site for Scriptus PR Club at GCET (`https://club.scriptus-gcet.workers.dev`).
 - [BioTrust-Pulse](https://gangasagar5928.github.io/about.html#biotrust-pulse): Fail-closed hardware-interlocked biometric diagnostic apparatus that verifies device integrity before measurement (Drafted — Filing in Progress).
 - [Drafted Patent Inventions](https://gangasagar5928.github.io/about.html): Inventor of four drafted patent applications across battery management security (Sentry BMS), medical anti-spoofing (BioTrustPulse), earthen primary power (Agastya), and spacecraft AI fault mitigation (RadZero Space AI).
-- [Dharma Daily](https://github.com/gangasagar5928/Dharma-Daily): 100% offline Android application with astronomical Panchang calculations and 360KB+ verified scriptural corpus.
+- [Dharma Daily](https://github.com/gangasagar5928/Dharma-Daily): 100% offline Android application with 455-day Drik Siddhanta Vedic Panchang calculations and 360KB+ verified scriptural corpus.
 - [VARUNA-SDS](https://github.com/gangasagar5928/VARUNA-SDS): Software-defined sonar payload for Autonomous Underwater Vehicles (AUVs) with 10–100kHz LFM chirp sweeps.
 - [SkyGuard AI](https://github.com/Priyanshu9040/Skyguard-AI): Automatic Weather Station anomaly detection engine with 5-in-1 hybrid ML pipeline.
-- [NVIDIA 6G Research Lab](https://github.com/gangasagar5928/nvidia-6g-research-lab): Independent CPU-only 5G/6G baseband PHY simulator (QAM, OFDM, 2x2 MIMO, LS/LMMSE, sync/RF impairments) cross-validated against NVIDIA Sionna with 79 passing tests.
+- [Agastya Galvanic System](https://github.com/gangasagar5928/agastya-galvanic-system): Biodegradable non-lithium earthen solid-state primary battery (<0.9V cold-start, 5.0V rail, ≥82% efficiency).
+- [Cyber-Physical Arghatta](https://github.com/gangasagar5928/cyber-physical-arghatta): Self-powered run-of-river hydrokinetic telemetry node using Acharya Piṅgala (7,4) FEC channel coding.
+- [Pancha-Mahabhuta Microgrid](https://github.com/gangasagar5928/pancha-mahabhuta-microgrid): Bio-solar hybrid MFC + PV micro-energy harvesting architecture (5.5V/1.0F supercap, ≥14h dark survival).
+- [Surya Siddhanta Tracker](https://github.com/gangasagar5928/surya-siddhanta-tracker): Sensorless deterministic dual-axis PV tracker using Surya Siddhanta integer trigonometry (≤1.5° error, ≥28% yield gain).
+- [Vedic Spire Electrodynamics](https://github.com/gangasagar5928/vedic-spire-electrodynamics): High-frequency impulse surge dissipation and non-ionizing grounding beds for concrete and heritage infrastructure.
 
 ## Academic & Institutional Affiliation
 - Institution: Galgotias College of Engineering & Technology (AKTU)
