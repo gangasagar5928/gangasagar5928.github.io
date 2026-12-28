@@ -466,6 +466,13 @@ function initCosmos3D() {
   };
   sunGroup.add(sunMesh);
 
+  const sunHitMesh = new THREE.Mesh(
+    new THREE.SphereGeometry(SUN_RADIUS * 1.35, 24, 24),
+    new THREE.MeshBasicMaterial({ transparent: true, opacity: 0, depthWrite: false, colorWrite: false })
+  );
+  sunHitMesh.userData = sunMesh.userData;
+  sunGroup.add(sunHitMesh);
+
   // 4b. Sun Heatwave Chromosphere Shimmer Shell
   const heatwaveShellMat = new THREE.ShaderMaterial({
     uniforms: {
@@ -827,7 +834,7 @@ function initCosmos3D() {
     }
   ];
 
-  const clickableMeshes = [sunMesh];
+  const clickableMeshes = [sunMesh, sunHitMesh];
   const planets = [];
 
   function build3DPlanet(spec) {
@@ -973,26 +980,43 @@ function initCosmos3D() {
       }
     }
 
-    // Invisible slightly larger raycast hit-sphere for easy clicking
+    // Invisible generous raycast hit-sphere for reliable clicking
     const hitMesh = new THREE.Mesh(
-      new THREE.SphereGeometry(Math.max(spec.size * 1.75, 2.7), 12, 12),
-      new THREE.MeshBasicMaterial({ visible: false })
+      new THREE.SphereGeometry(Math.max(spec.size * 2.1, 3.4), 16, 16),
+      new THREE.MeshBasicMaterial({ transparent: true, opacity: 0, depthWrite: false, colorWrite: false })
     );
-    hitMesh.userData = {
+    const metaData = {
       id: spec.id,
       name: spec.name,
       orbit: spec.orbit,
       category: spec.category
     };
+    hitMesh.userData = metaData;
+    mainMesh.userData = metaData;
     bodyContainer.add(hitMesh);
-    clickableMeshes.push(hitMesh);
+    clickableMeshes.push(mainMesh, hitMesh);
 
-    // Floating 3D-projected HTML Label
+    // Floating 3D-projected HTML Label (also clickable)
     let labelEl = null;
     if (labelsLayer) {
       labelEl = document.createElement('div');
       labelEl.className = 'planet-3d-label';
+      labelEl.setAttribute('role', 'button');
+      labelEl.setAttribute('tabindex', '0');
+      labelEl.setAttribute('title', `Open ${spec.name}`);
       labelEl.innerHTML = `<span class="planet-dot" style="background:${spec.color};box-shadow:0 0 8px ${spec.color};"></span><span>${spec.name}</span>`;
+      labelEl.addEventListener('pointerenter', () => {
+        hoveredId = spec.id;
+      });
+      labelEl.addEventListener('pointerleave', () => {
+        if (hoveredId === spec.id) hoveredId = null;
+      });
+      labelEl.addEventListener('click', (e) => {
+        e.stopPropagation();
+        if (typeof window.openTelemetryDossier === 'function') {
+          window.openTelemetryDossier(spec.id);
+        }
+      });
       labelsLayer.appendChild(labelEl);
     }
 
@@ -1019,12 +1043,27 @@ function initCosmos3D() {
     };
   }
 
-  // Sun HTML label
+  // Sun HTML label (also clickable)
   let sunLabelEl = null;
   if (labelsLayer) {
     sunLabelEl = document.createElement('div');
     sunLabelEl.className = 'planet-3d-label sun-label';
+    sunLabelEl.setAttribute('role', 'button');
+    sunLabelEl.setAttribute('tabindex', '0');
+    sunLabelEl.setAttribute('title', 'About Aman Kumar Singh');
     sunLabelEl.innerHTML = `<span class="planet-dot" style="background:#fbbf24;box-shadow:0 0 10px #fbbf24;"></span><span>AMAN KUMAR SINGH</span>`;
+    sunLabelEl.addEventListener('pointerenter', () => {
+      hoveredId = 'sun';
+    });
+    sunLabelEl.addEventListener('pointerleave', () => {
+      if (hoveredId === 'sun') hoveredId = null;
+    });
+    sunLabelEl.addEventListener('click', (e) => {
+      e.stopPropagation();
+      if (typeof window.openTelemetryDossier === 'function') {
+        window.openTelemetryDossier('sun');
+      }
+    });
     labelsLayer.appendChild(sunLabelEl);
   }
 
@@ -1047,25 +1086,29 @@ function initCosmos3D() {
     return { x: e.clientX - rect.left, y: e.clientY - rect.top };
   }
 
+  function pickPlanetAt(e) {
+    const localPos = updatePointer(e);
+    camera.updateMatrixWorld();
+    raycaster.setFromCamera(pointer, camera);
+    const hits = raycaster.intersectObjects(clickableMeshes, false);
+    return { localPos, hit: hits.length > 0 ? hits[0].object.userData : null };
+  }
+
   renderer.domElement.addEventListener('pointerdown', (e) => {
     downPos = { x: e.clientX, y: e.clientY };
-  });
+  }, { capture: true });
 
   renderer.domElement.addEventListener('pointermove', (e) => {
     if (!document.body.classList.contains('mode-cosmos')) return;
-    const localPos = updatePointer(e);
+    const { localPos, hit } = pickPlanetAt(e);
 
-    raycaster.setFromCamera(pointer, camera);
-    const hits = raycaster.intersectObjects(clickableMeshes, false);
-
-    if (hits.length > 0) {
-      const data = hits[0].object.userData;
-      hoveredId = data.id;
+    if (hit) {
+      hoveredId = hit.id;
       renderer.domElement.style.cursor = 'pointer';
       if (tooltip && tooltipOrbit && tooltipName && tooltipCat) {
-        tooltipOrbit.textContent = data.orbit;
-        tooltipName.textContent = data.name;
-        tooltipCat.textContent = data.category;
+        tooltipOrbit.textContent = hit.orbit;
+        tooltipName.textContent = hit.name;
+        tooltipCat.textContent = hit.category;
         tooltip.style.left = `${localPos.x}px`;
         tooltip.style.top = `${localPos.y}px`;
         tooltip.classList.add('visible');
@@ -1079,19 +1122,15 @@ function initCosmos3D() {
 
   renderer.domElement.addEventListener('pointerup', (e) => {
     if (!document.body.classList.contains('mode-cosmos')) return;
+    if (e.button !== 0 && e.pointerType === 'mouse') return;
     const distMoved = Math.hypot(e.clientX - downPos.x, e.clientY - downPos.y);
-    if (distMoved > 6) return;
+    if (distMoved > 12) return;
 
-    updatePointer(e);
-    raycaster.setFromCamera(pointer, camera);
-    const hits = raycaster.intersectObjects(clickableMeshes, false);
-    if (hits.length > 0) {
-      const id = hits[0].object.userData.id;
-      if (typeof window.openTelemetryDossier === 'function') {
-        window.openTelemetryDossier(id);
-      }
+    const { hit } = pickPlanetAt(e);
+    if (hit && typeof window.openTelemetryDossier === 'function') {
+      window.openTelemetryDossier(hit.id);
     }
-  });
+  }, { capture: true });
 
   // =========================================================================
   // 8. HUD CONTROLS INTEGRATION (Pause, Speed, Zoom, Reset, Mode Events)

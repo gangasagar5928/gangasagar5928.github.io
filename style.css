@@ -526,6 +526,8 @@ body.mode-cosmos .starfield-canvas {
   position: absolute;
   top: 0;
   left: 0;
+  pointer-events: auto;
+  cursor: pointer;
   display: inline-flex;
   align-items: center;
   gap: 0.35rem;
