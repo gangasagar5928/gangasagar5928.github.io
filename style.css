@@ -302,10 +302,11 @@ code {
   top: 0;
   left: 0;
   width: 100%;
-  padding: 1.1rem 5%;
+  padding: 1.1rem 4%;
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 1rem;
   z-index: 1000;
   transition: var(--transition-smooth);
   background: rgba(10, 10, 16, 0.22);
@@ -320,7 +321,7 @@ code {
   -webkit-backdrop-filter: blur(3px) saturate(130%);
   border-bottom: 1px solid rgba(255, 255, 255, 0.14);
   box-shadow: 0 8px 30px rgba(0, 0, 0, 0.35), inset 0 -1px 0 rgba(255, 255, 255, 0.05);
-  padding: 0.85rem 5%;
+  padding: 0.85rem 4%;
 }
 
 .nav-brand {
@@ -329,6 +330,7 @@ code {
   gap: 0.75rem;
   text-decoration: none;
   color: var(--text-primary);
+  flex-shrink: 0;
 }
 
 .brand-badge {
@@ -347,6 +349,7 @@ code {
   font-weight: 700;
   font-size: 0.95rem;
   letter-spacing: 1.5px;
+  white-space: nowrap;
 }
 
 .accent-dot {
@@ -356,15 +359,16 @@ code {
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 1.4rem;
+  gap: 1.15rem;
 }
 
 .nav-link {
   color: var(--text-secondary);
   text-decoration: none;
-  font-size: 0.82rem;
+  font-size: 0.8rem;
   font-weight: 600;
-  letter-spacing: 0.5px;
+  letter-spacing: 0.4px;
+  white-space: nowrap;
   transition: var(--transition-smooth);
   position: relative;
   padding: 0.25rem 0;
@@ -389,22 +393,40 @@ code {
 .nav-actions {
   display: flex;
   align-items: center;
-  gap: 0.75rem;
+  gap: 0.55rem;
+  flex-shrink: 0;
 }
 
 .btn-github-nav {
   display: inline-flex;
   align-items: center;
   gap: 0.45rem;
-  padding: 0.5rem 0.9rem;
+  padding: 0.45rem 0.8rem;
   background: rgba(255, 255, 255, 0.05);
   border: 1px solid var(--border-subtle);
   color: var(--text-primary);
   text-decoration: none;
-  font-size: 0.78rem;
+  font-size: 0.76rem;
   font-weight: 600;
   border-radius: 99px;
+  white-space: nowrap;
+  flex-shrink: 0;
   transition: var(--transition-smooth);
+}
+
+@media (max-width: 1380px) {
+  .navbar {
+    padding: 0.9rem 2.5%;
+  }
+  .nav-links {
+    gap: 0.85rem;
+  }
+  .btn-github-nav span {
+    display: none;
+  }
+  .btn-github-nav {
+    padding: 0.45rem 0.6rem;
+  }
 }
 
 .btn-github-nav:hover {
@@ -417,14 +439,16 @@ code {
   display: inline-flex;
   align-items: center;
   gap: 0.4rem;
-  padding: 0.5rem 0.95rem;
+  padding: 0.45rem 0.9rem;
   background: rgba(255, 51, 75, 0.12);
   border: 1px solid var(--border-active);
   color: #fff;
   text-decoration: none;
-  font-size: 0.78rem;
+  font-size: 0.76rem;
   font-weight: 700;
   border-radius: 99px;
+  white-space: nowrap;
+  flex-shrink: 0;
   transition: var(--transition-smooth);
 }
 
@@ -914,7 +938,8 @@ code {
 .badge-ci {
   display: inline-flex;
   align-items: center;
-  min-width: 80px;
+  justify-content: flex-end;
+  flex-shrink: 0;
   height: 20px;
   vertical-align: middle;
 }
@@ -923,6 +948,7 @@ code {
   display: block;
   height: 20px;
   width: auto;
+  max-width: none;
 }
 
 .project-cat {

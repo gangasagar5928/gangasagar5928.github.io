@@ -133,8 +133,8 @@
       return;
     }
 
-    // Search nearest available frame (backward first to leverage already-scrolled cache)
-    for (let delta = 1; delta < 40; delta++) {
+    // Search nearest available frame across full range (backward first)
+    for (let delta = 1; delta < TOTAL_FRAMES; delta++) {
       const backward = clampedIndex - delta;
       if (backward >= 0 && isLoadedMap[backward] && images[backward]?.complete && images[backward]?.naturalWidth > 0) {
         drawImageCover(ctx, images[backward], canvas.width, canvas.height);
@@ -150,37 +150,92 @@
     }
   }
 
-  // --- Image Sequence Preloader & Async GPU Decoder ---
-  function preloadImages() {
-    for (let i = 0; i < TOTAL_FRAMES; i++) {
-      const img = new Image();
-      img.decoding = 'async';
-      img.src = getFrameSrc(i);
+  // --- Progressive Concurrency-Bounded Frame Loader ---
+  const isRequestedMap = new Uint8Array(TOTAL_FRAMES);
+  const loadQueue = [];
+  let activeLoads = 0;
+  const MAX_CONCURRENT_LOADS = 10;
 
-      const onReady = () => {
-        isLoadedMap[i] = 1;
-        onImageLoaded(i);
-      };
-
-      if (typeof img.decode === 'function') {
-        img.decode().then(onReady).catch(() => {
-          if (img.complete && img.naturalWidth > 0) {
-            onReady();
-          } else {
-            img.onload = onReady;
-          }
-        });
-      } else {
-        img.onload = onReady;
-      }
-
-      img.onerror = () => {
-        isLoadedMap[i] = 0;
-        onImageLoaded(i);
-      };
-
-      images[i] = img;
+  function enqueueFrame(index, front = false) {
+    if (index < 0 || index >= TOTAL_FRAMES || isRequestedMap[index]) return;
+    isRequestedMap[index] = 1;
+    if (front) {
+      loadQueue.unshift(index);
+    } else {
+      loadQueue.push(index);
     }
+  }
+
+  function pumpLoadQueue() {
+    while (activeLoads < MAX_CONCURRENT_LOADS && loadQueue.length > 0) {
+      const index = loadQueue.shift();
+      activeLoads++;
+      loadSingleFrame(index);
+    }
+  }
+
+  function loadSingleFrame(index) {
+    const img = new Image();
+    img.decoding = 'async';
+    images[index] = img;
+
+    let settled = false;
+    const finish = (ok) => {
+      if (settled) return;
+      settled = true;
+      activeLoads = Math.max(0, activeLoads - 1);
+      isLoadedMap[index] = ok ? 1 : 0;
+      onImageLoaded(index);
+      pumpLoadQueue();
+    };
+
+    img.onload = () => {
+      if (typeof img.decode === 'function') {
+        img.decode().then(() => finish(true)).catch(() => finish(img.naturalWidth > 0));
+      } else {
+        finish(img.naturalWidth > 0);
+      }
+    };
+
+    img.onerror = () => finish(false);
+    img.src = getFrameSrc(index);
+
+    if (img.complete && img.naturalWidth > 0) {
+      finish(true);
+    }
+  }
+
+  function prioritizeAroundFrame(centerIndex) {
+    const center = Math.min(Math.max(Math.round(centerIndex), 0), TOTAL_FRAMES - 1);
+    for (let d = 0; d <= 16; d++) {
+      const f1 = center + d;
+      const f2 = center - d;
+      if (f1 < TOTAL_FRAMES && !isLoadedMap[f1]) {
+        const qIdx = loadQueue.indexOf(f1);
+        if (qIdx > 0) {
+          loadQueue.splice(qIdx, 1);
+          loadQueue.unshift(f1);
+        }
+      }
+      if (d > 0 && f2 >= 0 && !isLoadedMap[f2]) {
+        const qIdx = loadQueue.indexOf(f2);
+        if (qIdx > 0) {
+          loadQueue.splice(qIdx, 1);
+          loadQueue.unshift(f2);
+        }
+      }
+    }
+  }
+
+  function preloadImages() {
+    // 1. Keyframe anchors across 0..299 so full scroll never stalls
+    enqueueFrame(0);
+    enqueueFrame(TOTAL_FRAMES - 1);
+    for (let i = 0; i < TOTAL_FRAMES; i += 8) enqueueFrame(i);
+    for (let i = 4; i < TOTAL_FRAMES; i += 8) enqueueFrame(i);
+    for (let i = 2; i < TOTAL_FRAMES; i += 4) enqueueFrame(i);
+    for (let i = 0; i < TOTAL_FRAMES; i++) enqueueFrame(i);
+    pumpLoadQueue();
   }
 
   function onImageLoaded(index) {
@@ -190,6 +245,11 @@
     if (index === 0) {
       resizeCanvas();
       renderNearestFrame(0);
+    } else if (isLoadedMap[index]) {
+      const desired = Math.round(currentFrame);
+      if (index === desired || Math.abs(index - desired) < Math.abs(lastDrawnFrame - desired)) {
+        renderNearestFrame(desired);
+      }
     }
 
     const pct = Math.floor((loadedCount / TOTAL_FRAMES) * 100);
@@ -197,27 +257,27 @@
     if (progressPercentage) progressPercentage.textContent = pct;
     if (loadCountEl) loadCountEl.textContent = loadedCount;
 
-    // Dismiss preloader once sequence is cached
+    // Dismiss preloader once sequence is cached (or keyframes ready)
     if (loadedCount >= TOTAL_FRAMES && !isPreloaderComplete) {
       isPreloaderComplete = true;
       resizeCanvas();
       setTimeout(() => {
         if (preloader) preloader.classList.add('fade-out');
         resizeCanvas();
-        renderNearestFrame(0);
-      }, 300);
+        renderNearestFrame(Math.round(currentFrame));
+      }, 250);
     }
   }
 
-  // Fallback timer: unlock page after 4s regardless of network delays
+  // Fallback timer: unlock page after 3s once keyframes are underway
   setTimeout(() => {
     if (!isPreloaderComplete) {
       isPreloaderComplete = true;
       resizeCanvas();
       if (preloader) preloader.classList.add('fade-out');
-      renderNearestFrame(0);
+      renderNearestFrame(Math.round(currentFrame));
     }
-  }, 4000);
+  }, 3000);
 
   // --- Scroll Tracking Engine (Full Page Through Footer) ---
   function updateScrollProgress() {
@@ -228,6 +288,7 @@
     const rawProgress = window.scrollY / maxScroll;
     targetProgress = Math.min(Math.max(rawProgress, 0), 1);
     targetFrame = targetProgress * (TOTAL_FRAMES - 1);
+    prioritizeAroundFrame(targetFrame);
 
     // Navbar state
     if (navbar) {
@@ -240,6 +301,9 @@
   }
 
   window.addEventListener('scroll', updateScrollProgress, { passive: true });
+  if (typeof ResizeObserver === 'function') {
+    new ResizeObserver(updateScrollProgress).observe(document.body);
+  }
 
   // --- Milestone & HUD Updates ---
   function updateMilestones(progress, frameIndex) {
