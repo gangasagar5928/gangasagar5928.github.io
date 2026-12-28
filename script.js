@@ -20,11 +20,11 @@
       visualType: 'contain',
       description: 'Electrical & Electronics Engineering student at Galgotias College of Engineering & Technology. I build reliable embedded hardware, real-time audio and sonar signal processing, offline mobile AI apps, and full-stack web platforms. Founder of Fauji Niwas and ScrapMandi.',
       specs: [
-        '2,150+ GitHub Commits',
-        '217-Day Active Streak',
+        '2,555+ GitHub Commits',
+        '281-Day Active Streak',
         'NCC Air Wing ("AYE" Grade)',
         'B.Tech EEE @ Galgotias (AKTU)',
-        'Founder: Fauji Niwas (9 Cities)',
+        'Founder: Fauji Niwas (62+ Cantonments)',
         'Founder: ScrapMandi B2B'
       ],
       tags: ['C99 / C++', 'ESP32 FreeRTOS', 'Hardware Security', 'Audio & Sonar DSP', 'TinyML', 'Flutter', 'Firebase'],
@@ -93,60 +93,79 @@
       liveUrl: null
     },
     p4: {
-      designation: 'PROJECT 04 // ON-DEVICE AI',
+      designation: 'PROJECT 04 // SPACECRAFT AI',
+      title: 'ZOG-AI (RadZero) — Spacecraft ADCS Runtime',
+      category: 'IN-SITU RADIATION FAULT-TOLERANT AI',
+      status: '52/52 TESTS PASSING • <1MS HEALING',
+      visual: null,
+      description: 'An automatic immune system and emergency brake for COTS edge AI in aerospace ADCS. Protects against cosmic-ray SEU bit-flips using tiered activation invariants, rigid-body kinematic gating, and concurrency-safe CUDA memory healing in <1ms without system reboots.',
+      specs: [
+        '<1ms CUDA Healing',
+        'Zero-Reboot Recovery',
+        '52/52 Passing Tests',
+        '100.0% Process Uptime',
+        'Kinematic Safety Gating',
+        'Tiered Activation Invariants'
+      ],
+      tags: ['Python', 'PyTorch / CUDA', 'Aerospace ADCS', 'SEU Mitigation', 'Fault Containment'],
+      repoUrl: 'https://github.com/gangasagar5928/ZOG-AI',
+      liveUrl: null
+    },
+    p5: {
+      designation: 'PROJECT 05 // ON-DEVICE AI',
       title: 'Eloqui — 100% Offline AI Speaking Coach',
       category: 'MOBILE APP & ON-DEVICE AI',
-      status: '100% OFFLINE ON ANDROID',
+      status: '100% OFFLINE • 46/46 TESTS',
       visual: 'assets/projects/eloqui_logo.png',
       visualType: 'contain',
-      description: 'Android IELTS/TOEFL speaking practice app running speech-to-text (Whisper), a local LLM (llama.cpp), and voice synthesis (Piper TTS) completely offline via native C++ FFI. Managed model loading to keep peak RAM under 1.2GB without crashes.',
+      description: 'Android IELTS/TOEFL/PTE/DET speaking practice app running speech-to-text (Whisper), a local LLM (llama.cpp), and voice synthesis (Piper TTS) completely offline via native C++ FFI. Managed model loading to keep peak RAM under 1.2GB without crashes.',
       specs: [
         'Peak RAM < 1.2GB',
         'Zero Cloud API Costs',
         'llama.cpp + Whisper + Piper',
         'Native C++ FFI Bindings',
-        '25 Passing Unit Tests',
-        'IELTS / TOEFL Practice'
+        '46 Passing Unit Tests',
+        '100% Offline on Android'
       ],
       tags: ['Flutter / Dart', 'C++ Native FFI', 'llama.cpp', 'Whisper.cpp', 'Piper TTS', 'Android'],
       repoUrl: 'https://github.com/gangasagar5928/Eloqui',
       liveUrl: null
     },
-    p5: {
-      designation: 'PROJECT 05 // WEB PLATFORM',
+    p6: {
+      designation: 'PROJECT 06 // WEB PLATFORM',
       title: 'Fauji Niwas — Cantonment Housing Network',
       category: 'ENCRYPTED HOUSING WEB APP',
       status: 'DEPLOYED & LIVE ON FIREBASE',
       visual: 'assets/projects/faujiniwas_logo.png',
       visualType: 'contain',
-      description: 'Founder & Lead Developer. Zero-brokerage housing and relocation web app built for Indian Armed Forces personnel across 9 Cantonment cities. Uses client-side encryption (AES-256-GCM + RSA-OAEP) so personal contact info never sits unencrypted on the server.',
+      description: 'Founder & Lead Developer. Zero-brokerage housing and transit relocation network for Indian Armed Forces personnel across 62+ military cantonments. Uses client-side encryption (AES-256-GCM + RSA-OAEP), React 19, Vite, Firebase, and a companion Android APK.',
       specs: [
         'AES-256-GCM + RSA-OAEP',
-        '9 Cantonment Cities',
+        '62+ Military Cantonments',
         'End-to-End Encrypted',
-        'Firebase Hosting & Auth',
+        'React 19 + Vite + Flutter',
         'Firestore Security Rules',
         'Zero Broker Fees'
       ],
-      tags: ['React 18', 'Vite', 'Tailwind CSS', 'Firebase Firestore', 'Firebase Hosting', 'Encryption'],
+      tags: ['React 19', 'Vite', 'Tailwind CSS', 'Firebase', 'Flutter APK', 'Encryption'],
       repoUrl: 'https://github.com/gangasagar5928/faujiniwas',
       liveUrl: 'https://faujiniwas.web.app',
       liveText: 'Open faujiniwas.web.app ↗'
     },
-    p6: {
-      designation: 'PROJECT 06 // FULL-STACK + MOBILE',
+    p7: {
+      designation: 'PROJECT 07 // FULL-STACK + MOBILE',
       title: 'ScrapMandi — B2B Industrial Scrap Marketplace',
       category: 'B2B MARKETPLACE & PAYMENTS',
       status: 'DEPLOYED & LIVE ON FIREBASE',
       visual: 'assets/projects/faujiniwas_logo.png',
       visualType: 'contain',
-      description: 'Founder & Full-Stack Engineer. B2B marketplace connecting verified industrial scrap sellers and bulk recycling buyers. Built with 39 React components (7,000+ lines), server-side Razorpay escrow webhooks via Cloud Functions, and a Flutter Android app.',
+      description: 'Founder & Full-Stack Engineer. Direct B2B marketplace connecting scrap yard owners, recyclers, and steel re-rolling mills across Delhi NCR hubs. Built with 39 React components (7,000+ lines), server-side Razorpay escrow webhooks, and a Flutter Android app.',
       specs: [
         '7,000+ Lines / 39 Components',
         'Razorpay Escrow Webhooks',
         '10 RBAC Collections',
         '3-ABI Flutter Android APK',
-        'Client Image Compression',
+        'Delhi NCR Industrial Hubs',
         '7 Regional Languages'
       ],
       tags: ['React 18', 'Vite', 'Firebase Functions', 'Razorpay API', 'Flutter Android', 'Tailwind CSS'],
@@ -154,18 +173,18 @@
       liveUrl: 'https://scrapmandi.web.app',
       liveText: 'Open scrapmandi.web.app ↗'
     },
-    p7: {
-      designation: 'PROJECT 07 // MOBILE APP',
+    p8: {
+      designation: 'PROJECT 08 // MOBILE APP',
       title: 'Dharma Daily — Offline Panchang & Scriptures App',
       category: 'OFFLINE MOBILE & ALGORITHMS',
       status: '100% OFFLINE ON ANDROID',
       visual: 'assets/projects/dharma_daily_logo.png',
       visualType: 'contain',
-      description: '100% offline Android app computing daily Vedic calendar dates (Tithi, Nakshatra, Yoga, Karana, Rahu Kaal) with pure math algorithms and an embedded 360KB+ verified scripture library—requiring zero internet access.',
+      description: '100% offline Android app computing daily Vedic calendar dates (455-day Drik Siddhanta Panchang: Tithi, Nakshatra, Yoga, Karana, Rahu Kaal) with pure math algorithms and an embedded 360KB+ verified scripture library—requiring zero internet access.',
       specs: [
         '100% Offline Mobile App',
+        '455-Day Drik Panchang',
         '360KB+ Verified JSON Data',
-        'Calendar Math Algorithms',
         '700 Bhagavad Gita Verses',
         '4 Vedas & Yoga Sutras',
         'Multi-Language Support'
@@ -174,24 +193,157 @@
       repoUrl: 'https://github.com/gangasagar5928/Dharma-Daily',
       liveUrl: null
     },
-    p8: {
-      designation: 'PROJECT 08 // 5G/6G PHY',
-      title: 'NVIDIA 6G Research Lab — CPU-Only PHY Simulator',
-      category: 'WIRELESS PHY SIMULATION & NVIDIA SIONNA',
-      status: '79 PASSING TESTS (CPU-ONLY)',
-      visual: 'assets/projects/nvidia_6g_visual.jpg',
-      visualType: 'cover',
-      description: 'Independent 5G/6G baseband PHY simulator built from first principles on CPU-only hardware and cross-validated against NVIDIA Sionna. Models QAM, OFDM, 2x2 MIMO, LS/LMMSE channel estimation, and RF synchronization/impairment recovery across 79 passing tests.',
+    p9: {
+      designation: 'PROJECT 09 // AUTONOMOUS AI AGENT',
+      title: 'CampusMate AI — Academic & Placement Twin',
+      category: 'FETCH.AI UAGENTS & ACP 0.3.0',
+      status: '29/29 PASSING TESTS',
+      visual: null,
+      description: 'Autonomous student twin agent built on Fetch.ai uAgents (v0.26.1) and Agent Chat Protocol (ACP 0.3.0) for ASI:One. Dynamically balances university midterms and CGPA requirements against technical interview & placement preparation via RAG and automated remediation.',
       specs: [
-        'SISO & 2x2 MIMO-OFDM',
-        'LS / LMMSE Channel Est',
-        'Schmidl-Cox + CFO/SFO Sync',
-        'Wiener PN & IQ Recovery',
-        'Sionna 2.2.1 Cross-Checked',
-        '79 Passing Pytest Cases'
+        'Fetch.ai uAgents v0.26.1',
+        'ACP 0.3.0 Compliant',
+        '29/29 Passing Tests',
+        'RAG Knowledge Retrieval',
+        'Deterministic Balancer',
+        'Apache 2.0 License'
       ],
-      tags: ['Python 3.11', 'NumPy / SciPy', 'PyTorch CPU', 'NVIDIA Sionna', 'Wireless PHY'],
-      repoUrl: 'https://github.com/gangasagar5928/nvidia-6g-research-lab',
+      tags: ['Python 3.12', 'uAgents', 'ACP 0.3.0', 'RAG', 'Autonomous AI'],
+      repoUrl: 'https://github.com/gangasagar5928/Campus_Mate-AI',
+      liveUrl: null
+    },
+    p10: {
+      designation: 'PROJECT 10 // CAMPUS GOVERNANCE PWA',
+      title: 'GEI Portal — Campus Resource & Event System',
+      category: 'GCET STUDENT COUNCIL SPA & PWA',
+      status: 'CLOUD-READY SPA & PWA',
+      visual: null,
+      description: 'Institutional resource scheduling and event-management platform built for Galgotias Educational Institutions (GEI) Student Council. Features conflict prevention, administrative sign-off, equipment requisitions, and 21 preloaded student clubs.',
+      specs: [
+        '21 Preloaded GCET Clubs',
+        'Conflict Prevention Engine',
+        'Spark Free-Tier Compliant',
+        'Dual Club-Head Seats',
+        'Administrative Sign-off',
+        'CI/CD Automated'
+      ],
+      tags: ['JavaScript', 'Firebase', 'PWA', 'SPA', 'RBAC'],
+      repoUrl: 'https://github.com/gangasagar5928/GEI-Portal-Campus-Resource-Event-Management',
+      liveUrl: null
+    },
+    p11: {
+      designation: 'PROJECT 11 // NEXT.JS WEB PLATFORM',
+      title: 'Scriptus — GCET Student PR Club Platform',
+      category: 'NEXT.JS 14 & CLOUDFLARE WORKERS',
+      status: 'DEPLOYED ON CLOUDFLARE WORKERS',
+      visual: null,
+      description: 'Official website and event-coordination showcase for Scriptus, the student-run Public Relations Club of Galgotias College of Engineering & Technology (GCET). Built with Next.js 14 App Router static export and Tailwind CSS.',
+      specs: [
+        'Next.js 14 App Router',
+        'Static Export Pipeline',
+        'Cloudflare Workers Edge',
+        'Tailwind CSS Typography',
+        'Event Showcase System',
+        'Live Production Site'
+      ],
+      tags: ['TypeScript', 'Next.js 14', 'Tailwind CSS', 'Cloudflare Workers'],
+      repoUrl: 'https://github.com/gangasagar5928/scriptus-pr-club',
+      liveUrl: 'https://club.scriptus-gcet.workers.dev',
+      liveText: 'Open Scriptus Live ↗'
+    },
+    p12: {
+      designation: 'PROJECT 12 // ENERGY HARVESTING',
+      title: 'Agastya Galvanic System — Earthen Primary Battery',
+      category: 'NON-LITHIUM ELECTROCHEMICAL POWER',
+      status: 'HARDWARE RESEARCH',
+      visual: null,
+      description: 'Biodegradable, non-lithium terracotta + sawdust earthen galvanic stack (Zn / CuSO4 / Cu) driving an ultra-low-input synchronous boost converter (<0.9V cold-start) to a regulated 5.0V ±2% rail at ≥82% efficiency for micro-sensors and micro-electrolyzer hydrogen generation.',
+      specs: [
+        '<0.9V Cold-Start Boost',
+        '5.0V ±2% Regulated Rail',
+        '≥82% Conversion Efficiency',
+        '0% Lithium / Zero Secondary',
+        '≥2.10V 2-Cell OCV',
+        'H2 Micro-Electrolyzer'
+      ],
+      tags: ['Power Electronics', 'Electrochemistry', 'Boost Converter', 'Python', 'Hardware'],
+      repoUrl: 'https://github.com/gangasagar5928/agastya-galvanic-system',
+      liveUrl: null
+    },
+    p13: {
+      designation: 'PROJECT 13 // HYDROKINETIC TELEMETRY',
+      title: 'Cyber-Physical Arghatta — Water Wheel IoT',
+      category: 'ENERGY HARVESTING & PINGALA (7,4) FEC',
+      status: 'HARDWARE RESEARCH',
+      visual: null,
+      description: 'Self-powered run-of-river micro-hydrokinetic generator (≥1.5W from 0.8–1.5 m/s stream flow, 3.3V ±1% bus) running Acharya Piṅgala combinatorial algorithms as a live (7,4) systematic linear block code across noisy optical/RF links without batteries.',
+      specs: [
+        '≥1.5W Cold-Start Hydro',
+        'Piṅgala (7,4) FEC Code',
+        '3.3V ±1% Regulated Bus',
+        'Zero Batteries Required',
+        'Laghu/Guru PWM Link',
+        'Zero Re-Transmissions'
+      ],
+      tags: ['Python', 'Embedded MCU', 'Channel Coding', 'Hydrokinetic', 'RF/Optical'],
+      repoUrl: 'https://github.com/gangasagar5928/cyber-physical-arghatta',
+      liveUrl: null
+    },
+    p14: {
+      designation: 'PROJECT 14 // BIO-SOLAR MICROGRID',
+      title: 'Pancha-Mahabhuta — Hybrid MFC + PV Harvester',
+      category: 'ZERO-MAINTENANCE AGRICULTURAL IOT',
+      status: 'HARDWARE RESEARCH',
+      visual: null,
+      description: 'Continuous hybrid energy harvester coupling an anaerobic benthic microbial fuel cell (MFC) with a miniature PV array into a 5.5V / 1.0F supercapacitor bank (330mV cold-start floor) for sub-GHz LoRa/BLE soil telemetry across 14+ hours of darkness.',
+      specs: [
+        '330mV Cold-Start Floor',
+        '5.5V / 1.0F Supercapacitor',
+        '≥14h Dark Survival Target',
+        'Benthic MFC + PV MPPT',
+        'Sub-GHz LoRa / BLE',
+        'Battery-Free Architecture'
+      ],
+      tags: ['MFC + PV MPPT', 'LoRa / BLE', 'Supercapacitor', 'Agri-IoT', 'Power Electronics'],
+      repoUrl: 'https://github.com/gangasagar5928/pancha-mahabhuta-microgrid',
+      liveUrl: null
+    },
+    p15: {
+      designation: 'PROJECT 15 // SOLAR PV TRACKING',
+      title: 'Surya Siddhanta — Sensorless Solar Tracker',
+      category: 'EMBEDDED ASTRONOMY & BIOCLIMATIC PV',
+      status: 'HARDWARE RESEARCH',
+      visual: null,
+      description: 'Sensorless deterministic dual-axis photovoltaic tracker computing solar azimuth (180° sweep) and elevation (90° sweep) purely from time and coordinates using integer trigonometric tables from the Surya Siddhanta on an 8-bit MCU (≤1.5° error, ≥28% yield gain).',
+      specs: [
+        '≤1.5° Pointing Accuracy',
+        '≥28% Energy Yield Gain',
+        '8-Bit Integer-Only MCU',
+        'No LDR Hunting Sensors',
+        '180° Azimuth / 90° Elev',
+        'Passive Bioclimatic HVAC'
+      ],
+      tags: ['8-Bit MCU', 'Solar PV', 'Integer Math', 'Dual-Axis Gimbal', 'Architecture'],
+      repoUrl: 'https://github.com/gangasagar5928/surya-siddhanta-tracker',
+      liveUrl: null
+    },
+    p16: {
+      designation: 'PROJECT 16 // HIGH VOLTAGE & EMC',
+      title: 'Vedic Spire Electrodynamics — Surge Grounding',
+      category: 'IMPULSE DISSIPATION & IEEE 80 / IEC 62305',
+      status: 'HARDWARE RESEARCH',
+      visual: null,
+      description: 'Scaled high-voltage transient dissipation test apparatus characterizing classical Kalasha, Brahmadanda, and Garbhanyasa mineralized earth grids against standard high-resistivity matrices for ≥40% impulse impedance reduction and <1.0 V/m step-potential suppression.',
+      specs: [
+        '≥40% Z_impulse Reduction',
+        'V_step < 1.0 V/m @ 150mm',
+        'IEEE Std 80 / IEC 62305',
+        'High-di/dt Surge Testing',
+        'Soil Ionization Mapping',
+        'Non-Ionizing Ground Beds'
+      ],
+      tags: ['High Voltage', 'EMC / LPS', 'Earth Grids', 'Surge Protection', 'Power Safety'],
+      repoUrl: 'https://github.com/gangasagar5928/vedic-spire-electrodynamics',
       liveUrl: null
     },
     satellite: {
@@ -325,558 +477,41 @@
 
   function renderStarfield() {
     if (!starfieldCanvas || !starfieldCtx) return;
-    const w = starfieldCanvas.width;
-    const h = starfieldCanvas.height;
+    if (!document.body.classList.contains('mode-cosmos')) {
+      const w = starfieldCanvas.width;
+      const h = starfieldCanvas.height;
+      starfieldCtx.clearRect(0, 0, w, h);
 
-    starfieldCtx.clearRect(0, 0, w, h);
+      for (let i = 0; i < stars.length; i++) {
+        const s = stars[i];
+        s.alpha += s.twinkleSpeed;
+        if (s.alpha > 0.9 || s.alpha < 0.15) {
+          s.twinkleSpeed = -s.twinkleSpeed;
+        }
 
-    for (let i = 0; i < stars.length; i++) {
-      const s = stars[i];
-      s.alpha += s.twinkleSpeed;
-      if (s.alpha > 0.9 || s.alpha < 0.15) {
-        s.twinkleSpeed = -s.twinkleSpeed;
+        starfieldCtx.beginPath();
+        starfieldCtx.arc(s.x, s.y, s.radius, 0, Math.PI * 2);
+        starfieldCtx.fillStyle = s.color;
+        starfieldCtx.globalAlpha = Math.max(0, Math.min(1, s.alpha));
+        starfieldCtx.fill();
       }
-
-      starfieldCtx.beginPath();
-      starfieldCtx.arc(s.x, s.y, s.radius, 0, Math.PI * 2);
-      starfieldCtx.fillStyle = s.color;
-      starfieldCtx.globalAlpha = Math.max(0, Math.min(1, s.alpha));
-      starfieldCtx.fill();
+      starfieldCtx.globalAlpha = 1.0;
     }
-    starfieldCtx.globalAlpha = 1.0;
 
     requestAnimationFrame(renderStarfield);
   }
 
   // =========================================================================
-  // 4. INTERACTIVE COSMOS SOLAR SYSTEM CANVAS
+  // 4. 3D COSMOS AUDIO FEEDBACK & QUICK JUMP CHIPS
   // =========================================================================
-  const cosmosCanvas = document.getElementById('cosmos-canvas');
-  const cosmosCtx = cosmosCanvas ? cosmosCanvas.getContext('2d') : null;
-  const tooltip = document.getElementById('cosmos-tooltip');
-  const tooltipOrbit = document.getElementById('tooltip-orbit');
-  const tooltipName = document.getElementById('tooltip-name');
-  const tooltipCat = document.getElementById('tooltip-cat');
-
-  // Camera & Interaction State
-  let cameraX = 0;
-  let cameraY = 0;
-  let targetCameraX = 0;
-  let targetCameraY = 0;
-  let zoom = 1.0;
-  let targetZoom = 1.0;
-  let isDragging = false;
-  let dragStartX = 0;
-  let dragStartY = 0;
-  let hoveredTarget = null;
-
-  // Simulation Controls
-  let isPaused = false;
-  let speedMultiplier = 1.0;
-  let globalTime = 0;
-
-  // Celestial Bodies Model
-  const PLANET_CONFIGS = [
-    {
-      id: 'p1',
-      name: 'NIRDHVANI',
-      orbit: 'PROJECT 01',
-      category: 'Audio Noise Cancellation',
-      radius: 125,
-      size: 13,
-      speed: 0.022,
-      angle: Math.random() * Math.PI * 2,
-      color: '#f59e0b',
-      glowColor: 'rgba(245, 158, 11, 0.45)',
-      ring: false
-    },
-    {
-      id: 'p2',
-      name: 'VARUNA-SDS',
-      orbit: 'PROJECT 02',
-      category: 'Underwater Sonar',
-      radius: 180,
-      size: 15,
-      speed: 0.017,
-      angle: Math.random() * Math.PI * 2,
-      color: '#00f0ff',
-      glowColor: 'rgba(0, 240, 255, 0.45)',
-      ring: true,
-      ringColor: 'rgba(0, 240, 255, 0.25)'
-    },
-    {
-      id: 'p3',
-      name: 'SkyGuard AI',
-      orbit: 'PROJECT 03',
-      category: 'Weather Sensor ML',
-      radius: 235,
-      size: 18,
-      speed: 0.013,
-      angle: Math.random() * Math.PI * 2,
-      color: '#10b981',
-      glowColor: 'rgba(16, 185, 129, 0.45)',
-      moon: true,
-      moonRadius: 18,
-      moonAngle: 0
-    },
-    {
-      id: 'p4',
-      name: 'Eloqui',
-      orbit: 'PROJECT 04',
-      category: 'Offline AI Speech Coach',
-      radius: 290,
-      size: 16,
-      speed: 0.010,
-      angle: Math.random() * Math.PI * 2,
-      color: '#a855f7',
-      glowColor: 'rgba(168, 85, 247, 0.45)'
-    },
-    {
-      id: 'p5',
-      name: 'Fauji Niwas',
-      orbit: 'PROJECT 05',
-      category: 'Encrypted Housing App',
-      radius: 350,
-      size: 18,
-      speed: 0.0075,
-      angle: Math.random() * Math.PI * 2,
-      color: '#ef4444',
-      glowColor: 'rgba(239, 68, 68, 0.45)',
-      shieldRing: true
-    },
-    {
-      id: 'p6',
-      name: 'ScrapMandi',
-      orbit: 'PROJECT 06',
-      category: 'B2B Marketplace',
-      radius: 415,
-      size: 22,
-      speed: 0.0055,
-      angle: Math.random() * Math.PI * 2,
-      color: '#eab308',
-      glowColor: 'rgba(234, 179, 8, 0.45)',
-      saturnRings: true
-    },
-    {
-      id: 'p7',
-      name: 'Dharma Daily',
-      orbit: 'PROJECT 07',
-      category: 'Offline Calendar App',
-      radius: 475,
-      size: 16,
-      speed: 0.0040,
-      angle: Math.random() * Math.PI * 2,
-      color: '#3b82f6',
-      glowColor: 'rgba(59, 130, 246, 0.45)'
-    },
-    {
-      id: 'p8',
-      name: '6G PHY Lab',
-      orbit: 'PROJECT 08',
-      category: '5G/6G Wireless PHY',
-      radius: 530,
-      size: 16,
-      speed: 0.0034,
-      angle: Math.random() * Math.PI * 2,
-      color: '#00e5a3',
-      glowColor: 'rgba(0, 229, 163, 0.45)',
-      ring: true,
-      ringColor: 'rgba(0, 229, 163, 0.4)'
-    },
-    {
-      id: 'satellite',
-      name: 'Contact Me',
-      orbit: 'CONTACT',
-      category: 'Email, WhatsApp & Profiles',
-      radius: 585,
-      size: 9,
-      speed: 0.0028,
-      angle: Math.random() * Math.PI * 2,
-      color: '#ffffff',
-      glowColor: 'rgba(255, 255, 255, 0.6)',
-      isSatellite: true
-    }
-  ];
-
-  function resizeCosmosCanvas() {
-    if (!cosmosCanvas || !cosmosCtx) return;
-    cosmosCanvas.width = window.innerWidth;
-    cosmosCanvas.height = window.innerHeight;
-  }
-
-  function renderCosmosSimulation() {
-    if (!cosmosCanvas || !cosmosCtx) return;
-    const w = cosmosCanvas.width;
-    const h = cosmosCanvas.height;
-    const cx = w / 2 + cameraX;
-    const cy = h / 2 + cameraY;
-
-    // Smooth camera lerp
-    cameraX += (targetCameraX - cameraX) * 0.1;
-    cameraY += (targetCameraY - cameraY) * 0.1;
-    zoom += (targetZoom - zoom) * 0.1;
-
-    cosmosCtx.clearRect(0, 0, w, h);
-    cosmosCtx.save();
-
-    // Apply Camera Transform
-    cosmosCtx.translate(cx, cy);
-    cosmosCtx.scale(zoom, zoom);
-
-    // 1. Draw Orbit Lines
-    for (const p of PLANET_CONFIGS) {
-      const isHovered = hoveredTarget && hoveredTarget.id === p.id;
-      cosmosCtx.beginPath();
-      cosmosCtx.arc(0, 0, p.radius, 0, Math.PI * 2);
-      cosmosCtx.strokeStyle = isHovered ? 'rgba(0, 240, 255, 0.7)' : 'rgba(56, 189, 248, 0.14)';
-      cosmosCtx.lineWidth = isHovered ? 1.5 : 1;
-      cosmosCtx.setLineDash(p.isSatellite ? [4, 6] : []);
-      cosmosCtx.stroke();
-      cosmosCtx.setLineDash([]);
-    }
-
-    // 2. Draw Central Star (Sun: Aman Kumar Singh)
-    const sunPulse = Math.sin(globalTime * 0.03) * 3;
-    const sunRadius = 34 + sunPulse;
-
-    // Outer Solar Corona Flares
-    const coronaGrad = cosmosCtx.createRadialGradient(0, 0, 10, 0, 0, sunRadius * 2.2);
-    coronaGrad.addColorStop(0, 'rgba(251, 191, 36, 0.6)');
-    coronaGrad.addColorStop(0.4, 'rgba(245, 158, 11, 0.25)');
-    coronaGrad.addColorStop(1, 'rgba(245, 158, 11, 0)');
-    cosmosCtx.beginPath();
-    cosmosCtx.arc(0, 0, sunRadius * 2.2, 0, Math.PI * 2);
-    cosmosCtx.fillStyle = coronaGrad;
-    cosmosCtx.fill();
-
-    // Solar Core
-    const sunGrad = cosmosCtx.createRadialGradient(0, 0, 0, 0, 0, sunRadius);
-    sunGrad.addColorStop(0, '#ffffff');
-    sunGrad.addColorStop(0.3, '#fef08a');
-    sunGrad.addColorStop(0.7, '#f59e0b');
-    sunGrad.addColorStop(1, '#b45309');
-    cosmosCtx.beginPath();
-    cosmosCtx.arc(0, 0, sunRadius, 0, Math.PI * 2);
-    cosmosCtx.fillStyle = sunGrad;
-    cosmosCtx.shadowColor = '#f59e0b';
-    cosmosCtx.shadowBlur = 24;
-    cosmosCtx.fill();
-    cosmosCtx.shadowBlur = 0;
-
-    // Sun Label
-    cosmosCtx.font = '600 11px "JetBrains Mono", monospace';
-    cosmosCtx.fillStyle = '#fbbf24';
-    cosmosCtx.textAlign = 'center';
-    cosmosCtx.fillText('☀️ AMAN KUMAR SINGH', 0, sunRadius + 20);
-    cosmosCtx.font = '500 9px "JetBrains Mono", monospace';
-    cosmosCtx.fillStyle = '#94a3b8';
-    cosmosCtx.fillText('ABOUT ME // OVERVIEW', 0, sunRadius + 32);
-
-    // 3. Draw Orbiting Celestial Bodies
-    for (const p of PLANET_CONFIGS) {
-      if (!isPaused) {
-        p.angle += p.speed * speedMultiplier;
-      }
-
-      const px = Math.cos(p.angle) * p.radius;
-      const py = Math.sin(p.angle) * p.radius;
-      p.currentX = px;
-      p.currentY = py;
-
-      const isHovered = hoveredTarget && hoveredTarget.id === p.id;
-      const effectiveSize = isHovered ? p.size * 1.25 : p.size;
-
-      // Glow Halo
-      cosmosCtx.beginPath();
-      cosmosCtx.arc(px, py, effectiveSize * 1.8, 0, Math.PI * 2);
-      cosmosCtx.fillStyle = p.glowColor;
-      cosmosCtx.fill();
-
-      // Planet Sphere
-      cosmosCtx.beginPath();
-      cosmosCtx.arc(px, py, effectiveSize, 0, Math.PI * 2);
-      cosmosCtx.fillStyle = p.color;
-      cosmosCtx.shadowColor = p.color;
-      cosmosCtx.shadowBlur = isHovered ? 18 : 10;
-      cosmosCtx.fill();
-      cosmosCtx.shadowBlur = 0;
-
-      // Special Planetary Attributes
-      if (p.saturnRings) {
-        // ScrapMandi Saturn Rings
-        cosmosCtx.beginPath();
-        cosmosCtx.ellipse(px, py, effectiveSize * 2.3, effectiveSize * 0.75, -Math.PI / 6, 0, Math.PI * 2);
-        cosmosCtx.strokeStyle = 'rgba(234, 179, 8, 0.65)';
-        cosmosCtx.lineWidth = 3;
-        cosmosCtx.stroke();
-      }
-
-      if (p.shieldRing) {
-        // Fauji Niwas Defense Shield Ring
-        cosmosCtx.beginPath();
-        cosmosCtx.arc(px, py, effectiveSize * 1.6, 0, Math.PI * 2);
-        cosmosCtx.strokeStyle = 'rgba(239, 68, 68, 0.4)';
-        cosmosCtx.lineWidth = 1.5;
-        cosmosCtx.setLineDash([3, 4]);
-        cosmosCtx.stroke();
-        cosmosCtx.setLineDash([]);
-      }
-
-      if (p.ring) {
-        // VARUNA-SDS Sonar Concentric Rings
-        cosmosCtx.beginPath();
-        cosmosCtx.arc(px, py, effectiveSize * 1.6, 0, Math.PI * 2);
-        cosmosCtx.strokeStyle = p.ringColor;
-        cosmosCtx.lineWidth = 1.5;
-        cosmosCtx.stroke();
-      }
-
-      if (p.moon) {
-        // SkyGuard Orbiting Sensor Moon
-        if (!isPaused) p.moonAngle += 0.05 * speedMultiplier;
-        const mx = px + Math.cos(p.moonAngle) * p.moonRadius;
-        const my = py + Math.sin(p.moonAngle) * p.moonRadius;
-        cosmosCtx.beginPath();
-        cosmosCtx.arc(mx, my, 3.5, 0, Math.PI * 2);
-        cosmosCtx.fillStyle = '#6ee7b7';
-        cosmosCtx.fill();
-      }
-
-      if (p.isSatellite) {
-        // Subspace Relay Antenna Wings & Signal Strobe
-        cosmosCtx.fillStyle = '#38bdf8';
-        cosmosCtx.fillRect(px - 10, py - 1.5, 20, 3);
-        const blink = Math.sin(globalTime * 0.1) > 0;
-        if (blink) {
-          cosmosCtx.beginPath();
-          cosmosCtx.arc(px, py - 6, 2.5, 0, Math.PI * 2);
-          cosmosCtx.fillStyle = '#ef4444';
-          cosmosCtx.fill();
-        }
-      }
-
-      // Planet Label
-      cosmosCtx.font = '600 10px "JetBrains Mono", monospace';
-      cosmosCtx.fillStyle = isHovered ? '#00f0ff' : '#f8fafc';
-      cosmosCtx.textAlign = 'center';
-      cosmosCtx.fillText(p.name, px, py + effectiveSize + 14);
-    }
-
-    cosmosCtx.restore();
-
-    if (!isPaused) {
-      globalTime++;
-    }
-
-    requestAnimationFrame(renderCosmosSimulation);
-  }
-
-  // =========================================================================
-  // 5. HIT DETECTION, PANNING & ZOOMING FOR COSMOS CANVAS
-  // =========================================================================
-  function getCanvasMousePos(e) {
-    const rect = cosmosCanvas.getBoundingClientRect();
-    return {
-      x: e.clientX - rect.left,
-      y: e.clientY - rect.top
-    };
-  }
-
-  function getSimulationCoords(screenX, screenY) {
-    const cx = cosmosCanvas.width / 2 + cameraX;
-    const cy = cosmosCanvas.height / 2 + cameraY;
-    return {
-      x: (screenX - cx) / zoom,
-      y: (screenY - cy) / zoom
-    };
-  }
-
-  function findTargetAt(screenX, screenY) {
-    const simPos = getSimulationCoords(screenX, screenY);
-
-    // Check Sun first
-    const distToSun = Math.hypot(simPos.x, simPos.y);
-    if (distToSun <= 45) {
-      return { id: 'sun', name: 'Aman Kumar Singh', orbit: 'ABOUT ME', category: 'Embedded Systems & Full-Stack Engineer' };
-    }
-
-    // Check Planets
-    for (const p of PLANET_CONFIGS) {
-      if (typeof p.currentX === 'number') {
-        const dist = Math.hypot(simPos.x - p.currentX, simPos.y - p.currentY);
-        if (dist <= p.size + 14) {
-          return p;
-        }
-      }
-    }
-    return null;
-  }
-
-  if (cosmosCanvas) {
-    cosmosCanvas.addEventListener('mousedown', (e) => {
-      isDragging = true;
-      dragStartX = e.clientX - cameraX;
-      dragStartY = e.clientY - cameraY;
-    });
-
-    window.addEventListener('mousemove', (e) => {
-      if (isDragging) {
-        targetCameraX = e.clientX - dragStartX;
-        targetCameraY = e.clientY - dragStartY;
-        return;
-      }
-
-      if (!document.body.classList.contains('mode-cosmos')) return;
-
-      const pos = getCanvasMousePos(e);
-      const target = findTargetAt(pos.x, pos.y);
-
-      if (target) {
-        hoveredTarget = target;
-        cosmosCanvas.style.cursor = 'pointer';
-        if (tooltip && tooltipOrbit && tooltipName && tooltipCat) {
-          tooltipOrbit.textContent = target.orbit || 'CELESTIAL BODY';
-          tooltipName.textContent = target.name || 'UNKNOWN';
-          tooltipCat.textContent = target.category || 'TELEMETRY';
-          tooltip.style.left = `${pos.x}px`;
-          tooltip.style.top = `${pos.y}px`;
-          tooltip.classList.add('visible');
-        }
-      } else {
-        hoveredTarget = null;
-        cosmosCanvas.style.cursor = 'grab';
-        if (tooltip) tooltip.classList.remove('visible');
-      }
-    });
-
-    window.addEventListener('mouseup', () => {
-      isDragging = false;
-    });
-
-    cosmosCanvas.addEventListener('click', (e) => {
-      const pos = getCanvasMousePos(e);
-      const target = findTargetAt(pos.x, pos.y);
-      if (target) {
-        openTelemetryDossier(target.id);
-      }
-    });
-
-    cosmosCanvas.addEventListener('wheel', (e) => {
-      e.preventDefault();
-      const delta = e.deltaY < 0 ? 0.12 : -0.12;
-      targetZoom = Math.max(0.4, Math.min(2.5, targetZoom + delta));
-      updateTelemetryReadout();
-    }, { passive: false });
-
-    // Touch Support for Mobile
-    let touchStartDist = 0;
-    cosmosCanvas.addEventListener('touchstart', (e) => {
-      if (e.touches.length === 1) {
-        isDragging = true;
-        dragStartX = e.touches[0].clientX - cameraX;
-        dragStartY = e.touches[0].clientY - cameraY;
-      } else if (e.touches.length === 2) {
-        isDragging = false;
-        touchStartDist = Math.hypot(
-          e.touches[0].clientX - e.touches[1].clientX,
-          e.touches[0].clientY - e.touches[1].clientY
-        );
-      }
-    }, { passive: true });
-
-    cosmosCanvas.addEventListener('touchmove', (e) => {
-      if (e.touches.length === 1 && isDragging) {
-        targetCameraX = e.touches[0].clientX - dragStartX;
-        targetCameraY = e.touches[0].clientY - dragStartY;
-      } else if (e.touches.length === 2) {
-        const currentDist = Math.hypot(
-          e.touches[0].clientX - e.touches[1].clientX,
-          e.touches[0].clientY - e.touches[1].clientY
-        );
-        const diff = (currentDist - touchStartDist) * 0.005;
-        targetZoom = Math.max(0.4, Math.min(2.5, targetZoom + diff));
-        touchStartDist = currentDist;
-        updateTelemetryReadout();
-      }
-    }, { passive: true });
-
-    cosmosCanvas.addEventListener('touchend', (e) => {
-      if (e.changedTouches.length === 1) {
-        const pos = { x: e.changedTouches[0].clientX, y: e.changedTouches[0].clientY };
-        const target = findTargetAt(pos.x, pos.y);
-        if (target) {
-          openTelemetryDossier(target.id);
-        }
-      }
-      isDragging = false;
-    });
-  }
-
-  // =========================================================================
-  // 6. ORBITAL HUD CONTROLS (Pause, Speed, Zoom, Reset)
-  // =========================================================================
-  const playBtn = document.getElementById('orbit-play-btn');
-  const playIcon = document.getElementById('orbit-play-icon');
-  const speedBtns = document.querySelectorAll('.speed-btn');
-  const zoomInBtn = document.getElementById('zoom-in-btn');
-  const zoomOutBtn = document.getElementById('zoom-out-btn');
-  const zoomResetBtn = document.getElementById('zoom-reset-btn');
-  const telemetryText = document.getElementById('orbital-telemetry-text');
-
-  function updateTelemetryReadout() {
-    if (!telemetryText) return;
-    const speedStr = `${speedMultiplier.toFixed(1)}x`;
-    const zoomPct = `${Math.round(targetZoom * 100)}%`;
-    const statusStr = isPaused ? 'PAUSED' : 'ACTIVE';
-    telemetryText.textContent = `SPEED: ${speedStr} // ZOOM: ${zoomPct} // ${statusStr}`;
-  }
-
-  if (playBtn) {
-    playBtn.addEventListener('click', () => {
-      isPaused = !isPaused;
-      if (playIcon) playIcon.textContent = isPaused ? '▶' : '⏸';
-      audio.playClick();
-      updateTelemetryReadout();
-    });
-  }
-
-  speedBtns.forEach((btn) => {
-    btn.addEventListener('click', () => {
-      speedBtns.forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-      speedMultiplier = parseFloat(btn.dataset.speed || '1');
-      audio.playClick();
-      updateTelemetryReadout();
-    });
+  ['orbit-play-btn', 'zoom-in-btn', 'zoom-out-btn', 'zoom-reset-btn'].forEach((btnId) => {
+    const el = document.getElementById(btnId);
+    if (el) el.addEventListener('click', () => audio.playClick());
+  });
+  document.querySelectorAll('.speed-btn').forEach((btn) => {
+    btn.addEventListener('click', () => audio.playClick());
   });
 
-  if (zoomInBtn) {
-    zoomInBtn.addEventListener('click', () => {
-      targetZoom = Math.min(2.5, targetZoom + 0.25);
-      audio.playClick();
-      updateTelemetryReadout();
-    });
-  }
-
-  if (zoomOutBtn) {
-    zoomOutBtn.addEventListener('click', () => {
-      targetZoom = Math.max(0.4, targetZoom - 0.25);
-      audio.playClick();
-      updateTelemetryReadout();
-    });
-  }
-
-  if (zoomResetBtn) {
-    zoomResetBtn.addEventListener('click', () => {
-      targetCameraX = 0;
-      targetCameraY = 0;
-      targetZoom = 1.0;
-      audio.playClick();
-      updateTelemetryReadout();
-    });
-  }
-
-  // Quick Jump Chips (Bottom Right Bar)
   const jumpChips = document.querySelectorAll('.jump-chip');
   jumpChips.forEach((chip) => {
     chip.addEventListener('click', () => {
@@ -912,9 +547,9 @@
       if (mobileBtnCosmos) mobileBtnCosmos.classList.add('active');
       if (mobileBtnGrid) mobileBtnGrid.classList.remove('active');
 
-      resizeCosmosCanvas();
       audio.playModeSwitch();
       localStorage.setItem('cosmos_view_mode', 'cosmos');
+      window.dispatchEvent(new CustomEvent('cosmos:mode', { detail: { mode: 'cosmos' } }));
     } else {
       document.body.classList.remove('mode-cosmos');
       document.body.classList.add('mode-grid');
@@ -932,6 +567,7 @@
 
       audio.playModeSwitch();
       localStorage.setItem('cosmos_view_mode', 'grid');
+      window.dispatchEvent(new CustomEvent('cosmos:mode', { detail: { mode: 'grid' } }));
     }
   }
 
@@ -1048,6 +684,8 @@
     }
     audio.playClick();
   }
+
+  window.openTelemetryDossier = openTelemetryDossier;
 
   if (drawerCloseBtn) {
     drawerCloseBtn.addEventListener('click', closeTelemetryDossier);
@@ -1271,28 +909,36 @@
   const repoDescriptions = {
     'gangasagar5928.github.io': 'Personal portfolio website showcasing embedded hardware, audio/sonar DSP, and full-stack apps.',
     'NIRDHVANI': 'Low-cost throat-mic active noise cancellation headset for 120dB+ high-noise environments.',
-    'faujiniwas': 'Zero-brokerage housing web app for Indian Armed Forces personnel across 9 Cantonment cities.',
-    'Eloqui': '100% offline AI speaking coach running Whisper STT + llama.cpp + Piper TTS via C++ FFI.',
-    'ScrapMandi': 'B2B scrap marketplace connecting verified vendors and buyers with Razorpay escrow verification.',
-    'VARUNA-SDS': 'Software-defined underwater sonar system with STM32 DMA/DAC frequency sweeps.',
-    'Dharma-Daily': '100% offline Android app with Vedic calendar math and 360KB+ verified scripture library.',
+    'faujiniwas': 'Zero-brokerage housing web app for Indian Armed Forces personnel across 62+ military cantonments.',
+    'Eloqui': '100% offline AI speaking coach running Whisper STT + llama.cpp + Piper TTS via C++ FFI (46/46 tests).',
+    'ScrapMandi': 'B2B scrap marketplace connecting verified Delhi NCR vendors and steel mills with Razorpay escrow verification.',
+    'VARUNA-SDS': 'Software-defined underwater sonar system with STM32 DMA/DAC frequency sweeps (7.6 cm accuracy).',
+    'Dharma-Daily': '100% offline Android app with 455-day Drik Siddhanta Panchang math and 360KB+ verified scripture library.',
     'Skyguard-AI': 'Real-time weather station anomaly detection & predictive maintenance using ML and C99 firmware.',
-    'nvidia-6g-research-lab': 'Independent CPU-only 5G/6G baseband PHY simulator (QAM, OFDM, 2x2 MIMO, LS/LMMSE, RF sync) cross-validated against NVIDIA Sionna.'
+    'ZOG-AI': 'RadZero: In-situ radiation fault-tolerant runtime for COTS edge AI in spacecraft ADCS (<1ms CUDA healing, 52/52 tests).',
+    'Campus_Mate-AI': 'Autonomous Academic & Placement Twin Agent built on Fetch.ai uAgents v0.26.1 & ACP 0.3.0 (29/29 tests).',
+    'GEI-Portal-Campus-Resource-Event-Management': 'GCET Student Council SPA & PWA managing campus resources, event requisitions, and 21 clubs.',
+    'scriptus-pr-club': 'Official Next.js 14 & Cloudflare Workers platform for Scriptus, the student-run PR Club at GCET.',
+    'agastya-galvanic-system': 'Biodegradable, non-lithium earthen solid-state primary battery with <0.9V cold-start & 5.0V regulated rail.',
+    'cyber-physical-arghatta': 'Self-powered run-of-river hydrokinetic edge telemetry node utilizing Piṅgala (7,4) FEC channel coding.',
+    'pancha-mahabhuta-microgrid': 'Hybrid microbial fuel cell & photovoltaic micro-energy harvesting architecture for zero-maintenance agri-IoT.',
+    'surya-siddhanta-tracker': 'Sensorless deterministic dual-axis solar tracker driven by integer astronomical algorithms of Surya Siddhanta.',
+    'vedic-spire-electrodynamics': 'High-frequency impulse surge dissipation and non-ionizing mineralized grounding beds for infrastructure.'
   };
 
   async function syncLiveGitHubData() {
     try {
       const [userRes, reposRes] = await Promise.all([
         fetch('https://api.github.com/users/gangasagar5928'),
-        fetch('https://api.github.com/users/gangasagar5928/repos?sort=updated&per_page=20')
+        fetch('https://api.github.com/users/gangasagar5928/repos?sort=updated&per_page=30')
       ]);
 
       if (userRes.ok) {
         const user = await userRes.json();
         const reposCountEl = document.getElementById('gh-repos-count');
         const repoCountTitle = document.getElementById('repo-count-title');
-        if (reposCountEl) reposCountEl.textContent = user.public_repos || '14';
-        if (repoCountTitle) repoCountTitle.textContent = (user.public_repos ? user.public_repos - 1 : '13');
+        if (reposCountEl) reposCountEl.textContent = user.public_repos || '17';
+        if (repoCountTitle) repoCountTitle.textContent = (user.public_repos ? user.public_repos - 1 : '16');
       }
 
       if (reposRes.ok) {
@@ -1375,14 +1021,10 @@
   function init() {
     window.addEventListener('resize', () => {
       initStarfield();
-      resizeCosmosCanvas();
     }, { passive: true });
 
     initStarfield();
     renderStarfield();
-
-    resizeCosmosCanvas();
-    renderCosmosSimulation();
 
     // Check saved view mode preference (default: cosmos)
     const savedMode = localStorage.getItem('cosmos_view_mode') || 'cosmos';
