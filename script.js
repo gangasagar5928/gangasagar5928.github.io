@@ -664,7 +664,7 @@
     // Open Modal via Native showModal()
     if (typeof drawer.showModal === 'function') {
       try {
-        drawer.showModal();
+        if (!drawer.open) drawer.showModal();
       } catch (e) {
         drawer.setAttribute('open', '');
       }
@@ -672,15 +672,17 @@
       drawer.setAttribute('open', '');
     }
 
+    window.dispatchEvent(new CustomEvent('cosmos:dossier', { detail: { open: true, id } }));
     audio.playInspect();
   }
 
   function closeTelemetryDossier() {
     if (!drawer) return;
-    if (typeof drawer.close === 'function') {
+    if (typeof drawer.close === 'function' && drawer.open) {
       drawer.close();
     } else {
       drawer.removeAttribute('open');
+      window.dispatchEvent(new CustomEvent('cosmos:dossier', { detail: { open: false } }));
     }
     audio.playClick();
   }
@@ -694,6 +696,7 @@
   // Light dismiss fallback as recommended by modern-web-guidance
   if (drawer) {
     drawer.addEventListener('click', (e) => {
+      if (!drawer.open) return;
       const rect = drawer.getBoundingClientRect();
       const isInDialog = (
         e.clientX >= rect.left &&
@@ -706,8 +709,12 @@
       }
     });
 
+    drawer.addEventListener('close', () => {
+      window.dispatchEvent(new CustomEvent('cosmos:dossier', { detail: { open: false } }));
+    });
+
     drawer.addEventListener('cancel', () => {
-      // Native Escape key handled automatically
+      // Native Escape key handled automatically; 'close' event will fire
     });
   }
 

@@ -2086,8 +2086,14 @@ dialog.telemetry-drawer {
 }
 
 /* Modal Open State */
+dialog.telemetry-drawer:not([open]),
+dialog.telemetry-drawer:not([open])::backdrop {
+  pointer-events: none !important;
+}
+
 dialog.telemetry-drawer[open] {
   transform: translateX(0);
+  pointer-events: auto;
 }
 
 /* modern-web-guidance: overscroll-behavior containment */

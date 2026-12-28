@@ -467,7 +467,7 @@ function initCosmos3D() {
   sunGroup.add(sunMesh);
 
   const sunHitMesh = new THREE.Mesh(
-    new THREE.SphereGeometry(SUN_RADIUS * 1.35, 24, 24),
+    new THREE.SphereGeometry(SUN_RADIUS * 1.05, 24, 24),
     new THREE.MeshBasicMaterial({ transparent: true, opacity: 0, depthWrite: false, colorWrite: false })
   );
   sunHitMesh.userData = sunMesh.userData;
@@ -980,9 +980,9 @@ function initCosmos3D() {
       }
     }
 
-    // Invisible generous raycast hit-sphere for reliable clicking
+    // Invisible raycast hit-sphere sized cleanly around planet
     const hitMesh = new THREE.Mesh(
-      new THREE.SphereGeometry(Math.max(spec.size * 2.1, 3.4), 16, 16),
+      new THREE.SphereGeometry(Math.max(spec.size * 1.48, 2.2), 16, 16),
       new THREE.MeshBasicMaterial({ transparent: true, opacity: 0, depthWrite: false, colorWrite: false })
     );
     const metaData = {
@@ -1094,9 +1094,18 @@ function initCosmos3D() {
     return { localPos, hit: hits.length > 0 ? hits[0].object.userData : null };
   }
 
+  function triggerOpenDossier(id) {
+    if (!id || typeof window.openTelemetryDossier !== 'function') return;
+    // Defer past the current pointer/OrbitControls event frame so showModal()
+    // never marks #cosmos-canvas inert before OrbitControls finishes pointerup.
+    setTimeout(() => {
+      window.openTelemetryDossier(id);
+    }, 0);
+  }
+
   renderer.domElement.addEventListener('pointerdown', (e) => {
     downPos = { x: e.clientX, y: e.clientY };
-  }, { capture: true });
+  });
 
   renderer.domElement.addEventListener('pointermove', (e) => {
     if (!document.body.classList.contains('mode-cosmos')) return;
@@ -1127,10 +1136,21 @@ function initCosmos3D() {
     if (distMoved > 12) return;
 
     const { hit } = pickPlanetAt(e);
-    if (hit && typeof window.openTelemetryDossier === 'function') {
-      window.openTelemetryDossier(hit.id);
+    if (hit) {
+      triggerOpenDossier(hit.id);
     }
-  }, { capture: true });
+  });
+
+  // Pause OrbitControls while dossier modal is open and restore cleanly on close
+  window.addEventListener('cosmos:dossier', (e) => {
+    const isOpen = Boolean(e.detail && e.detail.open);
+    controls.enabled = !isOpen;
+    if (!isOpen) {
+      hoveredId = null;
+      if (tooltip) tooltip.classList.remove('visible');
+      renderer.domElement.style.cursor = 'grab';
+    }
+  });
 
   // =========================================================================
   // 8. HUD CONTROLS INTEGRATION (Pause, Speed, Zoom, Reset, Mode Events)
@@ -1235,6 +1255,7 @@ function initCosmos3D() {
 
     el.style.transform = `translate3d(${x.toFixed(1)}px, ${y.toFixed(1)}px, 0) translate(-50%, 14px)`;
     el.style.opacity = isHovered ? '1' : String(fade.toFixed(2));
+    el.style.zIndex = String(isHovered ? 999 : Math.max(1, Math.round(500 - dist)));
     el.classList.toggle('is-hovered', Boolean(isHovered));
   }
 
