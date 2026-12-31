@@ -473,11 +473,13 @@
     'C++': '#f34b7d',
     'C': '#555555',
     'Dart': '#00B4AB',
+    'Kotlin': '#A97BFF',
     'HTML': '#e34c26'
   };
 
   const repoDescriptions = {
     'gangasagar5928.github.io': 'Personal engineering portfolio website showcasing hardware architectures, DSP pipelines, and embedded systems.',
+    'FrostCapsule': 'Privacy-first Android Sound Capsule analytics with Snell\'s Law Crystal Frost AGSL shaders & KDE Connect sync.',
     'NIRDHVANI': 'Tactical dual-sensor adaptive noise cancellation for 120dB+ battlefield artillery noise using throat piezo & TinyML.',
     'faujiniwas': 'Zero-brokerage housing & transit relocation network for Indian Armed Forces personnel across 62+ military cantonments.',
     'Eloqui': '100% offline AI speaking coach running Whisper STT + llama.cpp + Piper TTS via native C++ FFI on Android (46/46 tests).',
@@ -508,8 +510,8 @@
         const user = await userRes.json();
         const reposCountEl = document.getElementById('gh-repos-count');
         const repoCountTitle = document.getElementById('repo-count-title');
-        if (reposCountEl) reposCountEl.textContent = user.public_repos || '17';
-        if (repoCountTitle) repoCountTitle.textContent = (user.public_repos ? user.public_repos - 1 : '16');
+        if (reposCountEl) reposCountEl.textContent = user.public_repos || '18';
+        if (repoCountTitle) repoCountTitle.textContent = (user.public_repos ? user.public_repos - 1 : '17');
       }
 
       if (reposRes.ok) {

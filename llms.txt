@@ -32,6 +32,7 @@
 - [Cyber-Physical Arghatta](https://github.com/gangasagar5928/cyber-physical-arghatta): Self-powered run-of-river hydrokinetic telemetry node using Acharya Piṅgala (7,4) FEC channel coding.
 - [Pancha-Mahabhuta Microgrid](https://github.com/gangasagar5928/pancha-mahabhuta-microgrid): Bio-solar hybrid MFC + PV micro-energy harvesting architecture (5.5V/1.0F supercap, ≥14h dark survival).
 - [Surya Siddhanta Tracker](https://github.com/gangasagar5928/surya-siddhanta-tracker): Sensorless deterministic dual-axis PV tracker using Surya Siddhanta integer trigonometry (≤1.5° error, ≥28% yield gain).
+- [FrostCapsule](https://github.com/gangasagar5928/FrostCapsule): Privacy-first Android Sound Capsule analytics with Snell's Law Crystal Frost AGSL shaders and KDE Connect cross-device tracking.
 - [Vedic Spire Electrodynamics](https://github.com/gangasagar5928/vedic-spire-electrodynamics): High-frequency impulse surge dissipation and non-ionizing grounding beds for concrete and heritage infrastructure.
 
 ## Entity Disambiguation & Official Media
