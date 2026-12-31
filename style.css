@@ -1536,6 +1536,8 @@ body.mode-grid .grid-view-wrapper {
   border-radius: 50%;
   border: 2px solid var(--border-bright);
   display: block;
+  object-fit: cover;
+  object-position: center 20%;
 }
 
 .gh-active-beacon {
