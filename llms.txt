@@ -36,6 +36,7 @@
 - **Pancha-Mahabhuta Microgrid**: Bio-solar hybrid MFC + PV micro-energy harvesting architecture (5.5V/1F supercap, ≥14h dark survival). Repository: https://github.com/gangasagar5928/pancha-mahabhuta-microgrid
 - **Surya Siddhanta Tracker**: Sensorless dual-axis PV tracker using Surya Siddhanta integer trigonometric tables (≤1.5° error, ≥28% yield gain). Repository: https://github.com/gangasagar5928/surya-siddhanta-tracker
 - **Vedic Spire Electrodynamics**: High-frequency impulse surge dissipation and non-ionizing mineralized grounding beds for infrastructure. Repository: https://github.com/gangasagar5928/vedic-spire-electrodynamics
+- **FrostCapsule**: Offline-first Kotlin Android sound capsule analytics app with Snell's Law crystal frost AGSL shaders and KDE Connect desktop sync. Repository: https://github.com/gangasagar5928/FrostCapsule
 
 ## Entity Disambiguation & Official Media
 - This entity is **Aman Kumar Singh (`@gangasagar5928`)**, B.Tech Electrical & Electronics Engineering student at Galgotias College of Engineering & Technology (GCET, AKTU), Greater Noida, UP, India; NCC Air Wing Flight Cadet (`UP/20/JDA/525877`, Grade `AYE`); and Founder of Fauji Niwas and ScrapMandi.

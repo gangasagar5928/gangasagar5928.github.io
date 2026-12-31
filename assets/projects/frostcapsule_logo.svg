@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0%" stop-color="#3a0818"/>
+      <stop offset="100%" stop-color="#1A0208"/>
+    </radialGradient>
+    <linearGradient id="prism" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF5E7E"/>
+      <stop offset="50%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#D61D3D"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" rx="36" fill="url(#bg)"/>
+  <g transform="translate(12, 6) scale(2)">
+    <path fill="#FF5E7E" d="M54,20 L82,54 L54,88 L26,54 Z"/>
+    <path fill="#FFFFFF" fill-opacity="0.88" d="M54,26 L74,54 L54,82 L34,54 Z"/>
+    <path fill="#D61D3D" d="M54,36 L64,54 L54,72 L44,54 Z"/>
+  </g>
+  <text x="120" y="216" text-anchor="middle" fill="#ffd4de" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" letter-spacing="2.5">FROSTCAPSULE</text>
+</svg>

@@ -16,12 +16,12 @@
       title: 'Aman Kumar Singh (@gangasagar5928)',
       category: 'EMBEDDED SYSTEMS, SECURITY & FULL-STACK ENGINEER',
       status: 'OPEN TO INTERNSHIPS & ROLES',
-      visual: 'assets/projects/faujiniwas_logo.png',
-      visualType: 'contain',
+      visual: 'assets/aman_portrait.png',
+      visualType: 'cover',
       description: 'Electrical & Electronics Engineering student at Galgotias College of Engineering & Technology. I build reliable embedded hardware, real-time audio and sonar signal processing, offline mobile AI apps, and full-stack web platforms. Founder of Fauji Niwas and ScrapMandi.',
       specs: [
-        '2,555+ GitHub Commits',
-        '281-Day Active Streak',
+        '2,585+ GitHub Commits',
+        '284-Day Active Streak',
         'NCC Air Wing ("AYE" Grade)',
         'B.Tech EEE @ Galgotias (AKTU)',
         'Founder: Fauji Niwas (62+ Cantonments)',
@@ -97,7 +97,8 @@
       title: 'ZOG-AI (RadZero) — Spacecraft ADCS Runtime',
       category: 'IN-SITU RADIATION FAULT-TOLERANT AI',
       status: '52/52 TESTS PASSING • <1MS HEALING',
-      visual: null,
+      visual: 'assets/projects/zog_ai_logo.png',
+      visualType: 'contain',
       description: 'An automatic immune system and emergency brake for COTS edge AI in aerospace ADCS. Protects against cosmic-ray SEU bit-flips using tiered activation invariants, rigid-body kinematic gating, and concurrency-safe CUDA memory healing in <1ms without system reboots.',
       specs: [
         '<1ms CUDA Healing',
@@ -157,7 +158,7 @@
       title: 'ScrapMandi — B2B Industrial Scrap Marketplace',
       category: 'B2B MARKETPLACE & PAYMENTS',
       status: 'DEPLOYED & LIVE ON FIREBASE',
-      visual: 'assets/projects/faujiniwas_logo.png',
+      visual: 'assets/projects/scrapmandi_logo.png',
       visualType: 'contain',
       description: 'Founder & Full-Stack Engineer. Direct B2B marketplace connecting scrap yard owners, recyclers, and steel re-rolling mills across Delhi NCR hubs. Built with 39 React components (7,000+ lines), server-side Razorpay escrow webhooks, and a Flutter Android app.',
       specs: [
@@ -198,7 +199,8 @@
       title: 'CampusMate AI — Academic & Placement Twin',
       category: 'FETCH.AI UAGENTS & ACP 0.3.0',
       status: '29/29 PASSING TESTS',
-      visual: null,
+      visual: 'assets/projects/campus_mate_logo.png',
+      visualType: 'contain',
       description: 'Autonomous student twin agent built on Fetch.ai uAgents (v0.26.1) and Agent Chat Protocol (ACP 0.3.0) for ASI:One. Dynamically balances university midterms and CGPA requirements against technical interview & placement preparation via RAG and automated remediation.',
       specs: [
         'Fetch.ai uAgents v0.26.1',
@@ -217,7 +219,8 @@
       title: 'GEI Portal — Campus Resource & Event System',
       category: 'GCET STUDENT COUNCIL SPA & PWA',
       status: 'CLOUD-READY SPA & PWA',
-      visual: null,
+      visual: 'assets/projects/gei_portal_logo.png',
+      visualType: 'contain',
       description: 'Institutional resource scheduling and event-management platform built for Galgotias Educational Institutions (GEI) Student Council. Features conflict prevention, administrative sign-off, equipment requisitions, and 21 preloaded student clubs.',
       specs: [
         '21 Preloaded GCET Clubs',
@@ -236,7 +239,8 @@
       title: 'Scriptus — GCET Student PR Club Platform',
       category: 'NEXT.JS 14 & CLOUDFLARE WORKERS',
       status: 'DEPLOYED ON CLOUDFLARE WORKERS',
-      visual: null,
+      visual: 'assets/projects/scriptus_logo.png',
+      visualType: 'contain',
       description: 'Official website and event-coordination showcase for Scriptus, the student-run Public Relations Club of Galgotias College of Engineering & Technology (GCET). Built with Next.js 14 App Router static export and Tailwind CSS.',
       specs: [
         'Next.js 14 App Router',
@@ -256,7 +260,8 @@
       title: 'Agastya Galvanic System — Earthen Primary Battery',
       category: 'NON-LITHIUM ELECTROCHEMICAL POWER',
       status: 'HARDWARE RESEARCH',
-      visual: null,
+      visual: 'assets/projects/agastya_logo.png',
+      visualType: 'contain',
       description: 'Biodegradable, non-lithium terracotta + sawdust earthen galvanic stack (Zn / CuSO4 / Cu) driving an ultra-low-input synchronous boost converter (<0.9V cold-start) to a regulated 5.0V ±2% rail at ≥82% efficiency for micro-sensors and micro-electrolyzer hydrogen generation.',
       specs: [
         '<0.9V Cold-Start Boost',
@@ -275,7 +280,8 @@
       title: 'Cyber-Physical Arghatta — Water Wheel IoT',
       category: 'ENERGY HARVESTING & PINGALA (7,4) FEC',
       status: 'HARDWARE RESEARCH',
-      visual: null,
+      visual: 'assets/projects/arghatta_logo.png',
+      visualType: 'contain',
       description: 'Self-powered run-of-river micro-hydrokinetic generator (≥1.5W from 0.8–1.5 m/s stream flow, 3.3V ±1% bus) running Acharya Piṅgala combinatorial algorithms as a live (7,4) systematic linear block code across noisy optical/RF links without batteries.',
       specs: [
         '≥1.5W Cold-Start Hydro',
@@ -294,7 +300,8 @@
       title: 'Pancha-Mahabhuta — Hybrid MFC + PV Harvester',
       category: 'ZERO-MAINTENANCE AGRICULTURAL IOT',
       status: 'HARDWARE RESEARCH',
-      visual: null,
+      visual: 'assets/projects/pancha_mahabhuta_logo.png',
+      visualType: 'contain',
       description: 'Continuous hybrid energy harvester coupling an anaerobic benthic microbial fuel cell (MFC) with a miniature PV array into a 5.5V / 1.0F supercapacitor bank (330mV cold-start floor) for sub-GHz LoRa/BLE soil telemetry across 14+ hours of darkness.',
       specs: [
         '330mV Cold-Start Floor',
@@ -313,7 +320,8 @@
       title: 'Surya Siddhanta — Sensorless Solar Tracker',
       category: 'EMBEDDED ASTRONOMY & BIOCLIMATIC PV',
       status: 'HARDWARE RESEARCH',
-      visual: null,
+      visual: 'assets/projects/surya_siddhanta_logo.png',
+      visualType: 'contain',
       description: 'Sensorless deterministic dual-axis photovoltaic tracker computing solar azimuth (180° sweep) and elevation (90° sweep) purely from time and coordinates using integer trigonometric tables from the Surya Siddhanta on an 8-bit MCU (≤1.5° error, ≥28% yield gain).',
       specs: [
         '≤1.5° Pointing Accuracy',
@@ -332,7 +340,8 @@
       title: 'Vedic Spire Electrodynamics — Surge Grounding',
       category: 'IMPULSE DISSIPATION & IEEE 80 / IEC 62305',
       status: 'HARDWARE RESEARCH',
-      visual: null,
+      visual: 'assets/projects/vedic_spire_logo.png',
+      visualType: 'contain',
       description: 'Scaled high-voltage transient dissipation test apparatus characterizing classical Kalasha, Brahmadanda, and Garbhanyasa mineralized earth grids against standard high-resistivity matrices for ≥40% impulse impedance reduction and <1.0 V/m step-potential suppression.',
       specs: [
         '≥40% Z_impulse Reduction',
@@ -346,13 +355,33 @@
       repoUrl: 'https://github.com/gangasagar5928/vedic-spire-electrodynamics',
       liveUrl: null
     },
+    p17: {
+      designation: 'PROJECT 17 // AUDIO & AGSL SHADERS',
+      title: 'FrostCapsule — Sound Capsule Analytics',
+      category: 'KOTLIN ANDROID & SNEL’S LAW AGSL SHADERS',
+      status: 'ANDROID APP • KDE CONNECT SYNC',
+      visual: 'assets/projects/frostcapsule_logo.svg',
+      visualType: 'contain',
+      description: 'Offline-first Android sound analytics capsule tracking hourly audio exposure and acoustic telemetry with physically modeled Snell\'s Law crystal frost AGSL shaders and seamless desktop sync over KDE Connect.',
+      specs: [
+        'Snell\'s Law AGSL Shaders',
+        'Kotlin & Jetpack Compose',
+        'KDE Connect Desktop Sync',
+        'Hourly Acoustic Telemetry',
+        'Adaptive Crimson Iconography',
+        'Zero Cloud Tracking'
+      ],
+      tags: ['Kotlin', 'Jetpack Compose', 'AGSL Shaders', 'KDE Connect', 'Android'],
+      repoUrl: 'https://github.com/gangasagar5928/FrostCapsule',
+      liveUrl: null
+    },
     satellite: {
       designation: 'CONTACT & LINKS',
       title: 'Get in Touch — Direct Contact Links',
       category: 'EMAIL, WHATSAPP, GITHUB & LINKEDIN',
       status: 'OPEN TO OPPORTUNITIES',
-      visual: 'assets/projects/faujiniwas_logo.png',
-      visualType: 'contain',
+      visual: 'assets/aman_portrait.png',
+      visualType: 'cover',
       description: 'Available for embedded systems, hardware security, full-stack web, and on-device AI internships or engineering roles. Reach out directly via email, WhatsApp, or LinkedIn.',
       specs: [
         'Email: singhamankumar.5928@gmail.com',
@@ -910,11 +939,13 @@
     'C++': '#f34b7d',
     'C': '#555555',
     'Dart': '#00B4AB',
+    'Kotlin': '#A97BFF',
     'HTML': '#e34c26'
   };
 
   const repoDescriptions = {
     'gangasagar5928.github.io': 'Personal portfolio website showcasing embedded hardware, audio/sonar DSP, and full-stack apps.',
+    'FrostCapsule': 'Offline Android sound capsule analytics app with Snell\'s Law crystal frost AGSL shaders and KDE Connect sync.',
     'NIRDHVANI': 'Low-cost throat-mic active noise cancellation headset for 120dB+ high-noise environments.',
     'faujiniwas': 'Zero-brokerage housing web app for Indian Armed Forces personnel across 62+ military cantonments.',
     'Eloqui': '100% offline AI speaking coach running Whisper STT + llama.cpp + Piper TTS via C++ FFI (46/46 tests).',
@@ -944,8 +975,8 @@
         const user = await userRes.json();
         const reposCountEl = document.getElementById('gh-repos-count');
         const repoCountTitle = document.getElementById('repo-count-title');
-        if (reposCountEl) reposCountEl.textContent = user.public_repos || '17';
-        if (repoCountTitle) repoCountTitle.textContent = (user.public_repos ? user.public_repos - 1 : '16');
+        if (reposCountEl) reposCountEl.textContent = user.public_repos || '18';
+        if (repoCountTitle) repoCountTitle.textContent = (user.public_repos ? user.public_repos - 1 : '17');
       }
 
       if (reposRes.ok) {

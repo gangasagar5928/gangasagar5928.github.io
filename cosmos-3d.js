@@ -473,6 +473,38 @@ function initCosmos3D() {
   sunHitMesh.userData = sunMesh.userData;
   sunGroup.add(sunHitMesh);
 
+  // 4a-bis. Billboarded Circular Portrait Core inside Sun Photosphere
+  const sunTexLoader = new THREE.TextureLoader();
+  const sunPortraitTex = sunTexLoader.load('assets/aman_portrait.png');
+  sunPortraitTex.colorSpace = THREE.SRGBColorSpace;
+
+  const sunPortraitGroup = new THREE.Group();
+  const sunPortraitBackdrop = new THREE.Mesh(
+    new THREE.CircleGeometry(SUN_RADIUS * 0.72, 48),
+    new THREE.MeshBasicMaterial({ color: 0x090b12, transparent: true, opacity: 0.82, depthWrite: false })
+  );
+  sunPortraitBackdrop.position.z = SUN_RADIUS * 1.03;
+  sunPortraitBackdrop.renderOrder = 2;
+  sunPortraitGroup.add(sunPortraitBackdrop);
+
+  const sunPortraitMesh = new THREE.Mesh(
+    new THREE.CircleGeometry(SUN_RADIUS * 0.69, 48),
+    new THREE.MeshBasicMaterial({ map: sunPortraitTex, color: 0xc2bab0, transparent: true, depthWrite: false })
+  );
+  sunPortraitMesh.position.z = SUN_RADIUS * 1.05;
+  sunPortraitMesh.renderOrder = 3;
+  sunPortraitMesh.userData = sunMesh.userData;
+  sunPortraitGroup.add(sunPortraitMesh);
+
+  const sunPortraitFrame = new THREE.Mesh(
+    new THREE.TorusGeometry(SUN_RADIUS * 0.70, 0.13, 16, 64),
+    new THREE.MeshBasicMaterial({ color: 0xf59e0b, toneMapped: false })
+  );
+  sunPortraitFrame.position.z = SUN_RADIUS * 1.05;
+  sunPortraitFrame.renderOrder = 4;
+  sunPortraitGroup.add(sunPortraitFrame);
+  sunGroup.add(sunPortraitGroup);
+
   // 4b. Sun Heatwave Chromosphere Shimmer Shell
   const heatwaveShellMat = new THREE.ShaderMaterial({
     uniforms: {
@@ -827,14 +859,20 @@ function initCosmos3D() {
       tiltX: -0.33, tiltZ: 0.36, direction: -1
     },
     {
+      id: 'p17', name: 'FrostCapsule', orbit: 'PROJECT 17 // AUDIO & AGSL SHADERS',
+      category: 'Android Sound Analytics & Shaders', radius: 95.8, size: 1.5, speed: 0.043,
+      color: '#ff5e7e', color2: '#4c0519', style: 'ice',
+      tiltX: 0.28, tiltZ: -0.34, direction: 1, ring: true, ringColor: '#ff5e7e'
+    },
+    {
       id: 'satellite', name: 'Contact Me', orbit: 'RELAY // CONTACT & LINKS',
-      category: 'Email, WhatsApp, GitHub & LinkedIn', radius: 96.5, size: 1.25, speed: 0.042,
+      category: 'Email, WhatsApp, GitHub & LinkedIn', radius: 101.2, size: 1.25, speed: 0.040,
       color: '#ffffff', color2: '#38bdf8', style: 'tech',
       tiltX: 0.52, tiltZ: 0.24, direction: 1, isSatellite: true
     }
   ];
 
-  const clickableMeshes = [sunMesh, sunHitMesh];
+  const clickableMeshes = [sunMesh, sunHitMesh, sunPortraitMesh];
   const planets = [];
 
   function build3DPlanet(spec) {
@@ -1280,8 +1318,9 @@ function initCosmos3D() {
     deepStars.mat.uniforms.uTime.value = elapsed;
     stardustField.mat.uniforms.uTime.value = elapsed;
 
-    // Billboard solar heatwaves & corona toward camera
+    // Billboard solar heatwaves, corona & Sun portrait toward camera
     heatwavePlane.quaternion.copy(camera.quaternion);
+    sunPortraitGroup.quaternion.copy(camera.quaternion);
     sunMesh.rotation.y += dt * 0.06;
 
     // Update Planets (Random 3D directions, inclinations, self-spin & labels)
