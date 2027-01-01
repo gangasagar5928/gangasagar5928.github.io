@@ -29,7 +29,7 @@
       ],
       tags: ['C99 / C++', 'ESP32 FreeRTOS', 'Hardware Security', 'Audio & Sonar DSP', 'TinyML', 'Flutter', 'Firebase'],
       repoUrl: 'https://github.com/gangasagar5928',
-      liveUrl: 'about.html',
+      liveUrl: '/about',
       liveText: 'Full About Page ↗'
     },
     p1: {

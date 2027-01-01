@@ -1384,6 +1384,8 @@ body.mode-grid .grid-view-wrapper {
 .mission-img-contain {
   max-width: 85%;
   max-height: 85%;
+  width: auto;
+  height: auto;
   object-fit: contain;
   transition: transform 0.5s ease;
 }
